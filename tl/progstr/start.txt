@@ -1,0 +1,7 @@
+# start of a game: first test strings (session 1)
+A9:021757d8	Listen, all of you!\nWe will crush the Yellow Turbans!\nSend word to the lords as well!
+A9:02175c50	Shall I teach you how\nto play Sangokushi DS?
+A9:02175c74	Shall I tell you what is new\nin DS Original Mode?
+A9:02177404	  made for the DS
+A9:02177434	  based on Romance of the Three Kingdoms III
+A9:021774d0	Choose the game to play.

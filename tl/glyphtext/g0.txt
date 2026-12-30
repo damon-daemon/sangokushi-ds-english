@@ -1,0 +1,167 @@
+0208da00	Choose from the menu.
+0208da3e	The Han, after 400 glorious years, is failing. Led by Zhang Jiao and his Way of Great Peace, yellow hordes sweep the land.
+0208daac	To crush the tyrant Dong Zhuo, Cao Cao calls the lords to arms. So begins the age of warlords at the Han's end...
+0208db12	Lu Bu has slain Dong Zhuo. Across China, heroes stir to seize a realm now split among rival warlords.
+0208db7e	Swept along by history, Liu Bei shelters with Liu Biao, while Cao Cao fights Yuan Shao for mastery of the land.
+0208dbec	Liu Bei wins Zhuge Liang as strategist and aims to split the realm in three. Cao Cao crushes Yuan Shao and marches south.
+0208dc46	Sun Quan is King of Wu; three kingdoms stand. To avenge Guan Yu, Liu Bei vows to destroy Sun Quan.
+0208dca0	In the autumn winds of 234, Zhuge Liang dies at Wuzhang Plains. Jiang Wei takes up his will and fights on alone...
+0208dd10	Set the number of players.
+0208e40e	Officer Data
+0208e41c	Choose an officer.
+0208e434	Officer List
+0208e554	Han governor of Beiping and fellow pupil of Liu Bei under Lu Zhi. His all-white-horse elite riders fought Yellow Turbans and tribesmen.
+0208e5d8	Scion of the great Yuan clan and head of the league against Dong Zhuo. He vied with Cao Cao, but indecision cost him dearly at Guandu.
+0208e66a	First emperor of Shu Han, said to descend from a Han prince. From a volunteer army against the Yellow Turbans, he rose to rule a third of China.
+0208e6fc	Han governor of Beihai, descendant of Confucius and one of the Seven Masters. Later served Cao Cao, who executed him for opposing war on Liu Bei.
+0208e78a	Han governor of Ji who joined the league against Dong Zhuo. Yuan Shao, seeking a base, seized his province, and he fled to Zhang Miao.
+0208e814	Han governor of Dong Commandery and member of the league. Killed for refusing Liu Dai's plea to borrow food. Nephew of Qiao Xuan.
+0208e89e	Governor of Xuzhou and member of the league. Attacked by Cao Cao, he sought Kong Rong and Liu Bei's aid, then, ailing, begged Liu Bei to rule Xuzhou.
+0208e92c	Han inspector of Yu who joined the league. The histories say he was fine at judging men and lofty talk, but useless as a commander.
+0208e9b6	King of Wei. Made his name against the Yellow Turbans, then, after Dong Zhuo's death, built the great state of Wei. Posthumously Emperor Wu.
+0208ea4c	Han governor of Bing who seized power when He Jin called him to the capital. His tyranny went unchecked until Wang Yun and Lu Bu slew him.
+0208eae0	Han governor of Xiliang, heir of the great general Ma Yuan. He joined Dong Cheng's plot on Cao Cao, plotted anew at court, and was executed.
+0208eb78	Officer of Wei, once Han governor of Kuaiji. With Hua Xin he forced Emperor Xian to abdicate. Zhuge Liang shamed him in debate and he died of rage.
+0208ec0e	Han governor of Nanyang, half brother of Yuan Shao. Holding Sun Ce's Imperial Seal as surety, he declared himself emperor; misrule ruined him.
+0208ec90	Han governor of Jing, one of the Eight Worthies of Jiangxia. He kept Jing calm amid chaos, but indecision lost him chances to unite the land.
+0208ed22	Han inspector of Yang. He had the brave Taishi Ci, a man of his home district, but used him poorly. Beaten by Sun Ce, he fled to Jing.
+0208ed9e	Said to descend from Sunzi. Governor of Changsha after the Turban wars, vanguard of the league, slain at Xiangyang. Posthumously Emperor Wulie.
+0208ee30	Bandit of Wu who styled himself King of Virtue. Beaten by Sun Ce, he ran to Wang Lang, lost again, and was killed by Dong Xi.
+0208eec6	Han governor of Yi, of the imperial house. Seeing the Han decline, he took the post in Ba-Shu, said to breed emperors, and built his own power.
+0208ef44	Han general, "among men Lu Bu, among steeds Red Hare." He rampaged through betrayal after betrayal until his own men betrayed him.
+0208efcc	Eldest son of Sun Jian. With 3,000 men from Yuan Shu, he swiftly won Jiangdong as the "Little Conqueror." Died young of a wound from a hunt ambush.
+0208f05e	Dong Zhuo's general. He and Guo Si killed Wang Yun and ruled through Emperor Xian, until Yang Biao's ploy set them at war and ruin.
+0208f0f0	Han governor of Yi, son of Liu Yan. He invited Liu Bei to guard against Zhang Lu, was attacked by him, and surrendered to spare the people.
+0208f178	Master of the Five Pecks of Rice sect, who held Hanzhong. Beaten by Cao Cao but praised for sparing the storehouses; made a general.
+0208f204	First emperor of Wu and Sun Jian's second son. He succeeded Sun Ce, routed Cao Cao's host at Chibi, and took the throne in 229.
+0208f292	Governor of Wuling. Ignoring Gong Zhi, he sallied out against Zhang Fei, lost, and was shot by Gong Zhi on returning to the walls.
+0208f31c	Hot-tempered governor of Changsha. When Huang Zhong spared Guan Yu, he moved to execute him as a traitor, but Wei Yan slew him first.
+0208f396	Governor of Guiyang. He surrendered to Zhao Yun after Chibi, then angered him by proposing that he wed his widowed sister-in-law, Lady Fan.
+0208f416	Governor of Lingling. He sent his son Liu Xian and Xing Daorong against Liu Bei, surrendered when Liu Xian lost, and was kept in office.
+0208f49e	First Wei emperor, Cao Cao's second son by Lady Bian. As King of Wei, he forced Emperor Xian to yield the throne. His wars on Shu and Wu failed.
+0208f52c	King of the Nanman, who rose against Shu after Liu Bei died. Zhuge Liang seized and freed him seven times; then he truly submitted.
+0208f5b6	Second Shu emperor, mild and mediocre. Wine, women and the eunuch Huang Hao helped doom Shu. His childhood name, A Dou, means a dullard.
+0208f63e	Second Wei emperor. He relied on Sima Yi and Cao Zhen against Shu and Wu. After Zhuge Liang died, his palace building weakened Wei.
+02091394	Return to the main commands.
+020913b0	Move officers to one of your own adjacent cities.
+020913d8	Send gold, food, weapons and more to your other cities.
+0209140c	Raise the morale of the chosen officer.
+02091428	Attack an adjacent city of another realm.
+0209144c	Conscript from the people to add troops. Each 100 soldiers costs 10 gold and 100 food.
+0209149e	Recruit soldiers with high drill and morale to add troops. Each 100 soldiers costs 40 gold and 200 food.
+020914fc	Raise the drill of the chosen officer.
+02091518	Redistribute the troops of officers in the city. Leftover soldiers go back to the people.
+0209155a	Build warships. In a lake battle, each unit (one officer) needs one ship.
+020915ac	Search your own city for officers. Those you find become free officers.
+020915e8	Recruit free officers in your city, or officers of adjacent realms you have spied on.
+02091626	Give an officer a reward to raise loyalty.
+0209164a	Give food to the people to raise public support.
+0209166e	Leave a territory's strategy to its governor. Ones whose governor is no general or strategist are delegated automatically, and it can't be lifted.
+020916d0	Set the posts of your officers.
+020916ec	Dismiss a serving officer. A dismissed officer becomes a free officer.
+0209172e	Take an item from one of your officers for your ruler. The officer's loyalty drops sharply.
+02091786	Form an alliance with another realm. If it succeeds, their hostility falls sharply and they are less likely to attack.
+020917e4	Agree to attack a city bordering both realms together. The pact lasts 3 months.
+02091832	Ask for a truce when a war drags on. If it succeeds, the war ends and their hostility falls a little.
+02091894	Ask another realm to exchange food, weapons and more. If it succeeds, the trade is made and their hostility falls a little.
+02091900	Ask an ally for funds or weapons. If it succeeds, you get the aid and their hostility falls a little.
+02091960	Urge another realm to surrender. If it succeeds, you gain all their cities.
+020919aa	Break an alliance. Their hostility rises, and your officers' loyalty may fall.
+020919fe	Slip an officer into another realm's city to gather information. The longer the stay, the more you learn.
+02091a52	View information on your officers.
+02091a6c	View territories, other realms' cities and officers. Other realms' cities can't be seen unless you have spied on them.
+02091ace	View information on your territories in a list.
+02091aee	See who holds each battlefield in a list.
+02091b10	Check the specialty items of each city.
+02091b34	Check the realm map.
+02091b4c	Raise your city's Land Development to increase food income.
+02091b78	Raise your city's Farming to increase food income. Farming drops to 0 after the harvest in month 7.
+02091bd2	Raise your city's Flood Control and Irrigation. The higher the Irrigation, the more food you earn.
+02091c14	Raise your city's Commerce to increase gold income.
+02091c3e	Send your officers (loyalty 100 only) to another city as free officers. Once recruited there, they are sure to defect in war.
+02091cbe	Urge an officer in an adjacent foreign city to defect. Success lowers their loyalty, and within 3 months they are sure to defect in war.
+02091d3e	Send a forged letter to an officer in an adjacent foreign city to split them from their ruler. Success lowers their loyalty.
+02091da8	Set other realms against each other. Success raises the other ruler's hostility, making war more likely.
+02091e00	Urge an officer in an adjacent foreign city to rebel. If it succeeds, they rise up.
+02091e52	Sell food.
+02091e66	Buy food.
+02091e7a	Buy crossbows.
+02091e8c	Buy heavy crossbows.
+02091ea0	Buy horses.
+02091eb4	Abandon your realm and wander the land. You can raise an army in a vacant city.
+02091eee	If Hua Tuo is in the city, have him treat an officer.
+02091f1c	Levy gold and food from the people outside months 1 and 7. Doing so lowers public support.
+02091f6c	Change the tax rate for gold and food income in months 1 and 7.
+02091f9c	Save your data.
+02091fb4	Load your data.
+02091fcc	Change the settings.
+02091fe4	Quit the game.
+02091ffa	Takes 2 months to build and costs 1000 gold.
+02092022	Takes 4 months to build and costs 2000 gold.
+0209204a	Takes 6 months to build and costs 3000 gold.
+02092072	You can give up to 100. You can reward several officers at once.
+020920ac	Ruler only. War, Intelligence and more rise, and loyalty rises greatly.
+020920f4	Costs nothing, but is not as effective as gold or items.
+02092130	Aim to build up your army and expand your lands.
+0209215e	Aim to raise food income and grow commerce.
+02092188	Act according to the situation.
+020921a6	Delegate all territories with the same basic policy.
+020921cc	Lift delegation from all territories governed by a strategist or general.
+02092204	Set a basic policy for each city.
+02092226	War 85 or more, or War 70 or more and (Land + Naval) / 2 + Charm of 120 or more.
+02092272	Politics or Intelligence 80 or more.
+0209228e	Suits those with high War. They can't do Development or Diplomacy.
+020922c6	Suits those with high Intelligence and Politics. They can't join wars.
+020922fc	Appointing a civil or military officer as governor delegates the city. Not allowed in a ruler's own city.
+0209234c	Check the scenario's goal.
+0209236a	Move by spending mobility. The cost depends on the terrain you cross.
+020923b8	Attack an adjacent enemy unit.
+020923d8	Several units next to an enemy attack all at once.
+02092406	Attack without a counterattack. Only possible when a unit that used [Ambush] is next to an enemy.
+02092466	Attack from range with no counterattack. (Crossbow and heavy crossbow units only)
+020924aa	Attack from range with no counterattack and set the ground on fire. (Crossbow and heavy crossbow units only)
+020924fe	Attack the enemy over and over. You deal more damage, but your unit suffers more too.
+02092558	Duel an adjacent enemy officer. Refusing lowers the unit's morale. The winner can capture the loser.
+020925cc	Set fire to adjacent terrain or ships. If an enemy is still there next turn, they lose soldiers.
+02092674	Turns officers sent by the [Sleeper Agent] scheme, those pledged by [Turncoat], or those with low loyalty.
+020926f0	Make enemy units next to yours fight each other. The lower the enemy officer's Intelligence, the better the odds.
+02092746	Spread false reports to halt nearby enemy units. High Intelligence widens the range. Low enemy Intelligence raises the odds.
+020927cc	View your officers' information. Usable any number of times per turn.
+02092804	View nearby enemy officers. High Intelligence widens the range. Costs gold.
+02092862	Retreat all your units to an adjacent city of your own or a vacant one.
+0209289a	Withdraw the officers in the castle to an adjacent city of your own or a vacant one.
+020928d6	Send out officers from the castle. Only possible from a castle.
+0209290c	Leave everything to the computer.
+0209292e	Attack an adjacent enemy unit.
+0209294e	Attack from range with no counterattack. (Crossbow and heavy crossbow units only)
+02092992	Morale cost 40: Attack without a counterattack.
+020929bc	Morale cost 30: Strike the enemy several times.
+020929e2	Morale cost 40: Attack; may leave the enemy enraged for 2 turns.
+02092a2a	Morale cost 20: Challenge the enemy to a duel.
+02092a56	Morale cost 35: Reduces melee damage for 1 turn.
+02092a8a	Morale cost 35: Reduces ranged damage for 1 turn.
+02092abe	Morale cost 50: An officer charges alone, taking no counterattack and lowering enemy morale.
+02092b20	Morale cost 50: Heavy damage to an enemy 1-2 spaces away; may confuse for 2 turns.
+02092b96	Morale cost 20: Scale the wall and get into the castle.
+02092bc2	Morale cost 40: Attack; may confuse the enemy for 2 turns.
+02092c0a	Morale cost 20: Units next to the enemy attack at once.
+02092c46	Morale cost 50: Ranged attack on several units.
+02092c78	Morale cost 20: Attack the gate from range.
+02092ca4	Morale cost 20: Ranged attack that sets the ground on fire.
+02092ce0	Morale cost 40: Ranged attack likely to wound the enemy officer.
+02092d20	Morale cost 50: Heavy damage from range.
+02092d58	Morale cost 15: Put out fire on your unit's space.
+02092d88	Morale cost 20: Set fire to an adjacent space.
+02092db4	Morale cost 20: Hide in grass, forest or hills, then ambush an adjacent enemy.
+02092e04	Morale cost 20: Confuse the enemy for 5 turns.
+02092e32	Morale cost 20: Make enemy units next to yours fight each other.
+02092e6a	Morale cost 30: Lower the enemy's loyalty.
+02092e8e	Morale cost 60: Start fires over a wide area around the target space.
+02092ec6	Morale cost 40: Enrage the enemy for 3 turns.
+02092ef4	Morale cost 20: Make an enemy defect.
+02092f22	Morale cost 20: Cure an ally's ailment.
+02092f4c	Morale cost 40: Raise all allies' morale.
+02092f76	Morale cost 40: Lower all enemies' morale.
+02092f9e	Morale cost 35: Make it rain for 10 turns.
+02092fd2	Morale cost 40: Heavy damage to the gate.
+02093000	Morale cost 50: No food is used for 3 turns or more.

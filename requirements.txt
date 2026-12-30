@@ -1,0 +1,7 @@
+ndspy==4.2.0
+pillow>=10
+keystone-engine==0.9.2
+capstone>=5
+numpy
+unicorn  # tools/hooktest.py, entrytest.py only
+python-xlib  # tools/emu only

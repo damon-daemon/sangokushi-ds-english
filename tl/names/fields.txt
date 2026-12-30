@@ -1,0 +1,23 @@
+# battlefields: index in the table at 0x02122f62 <TAB> English
+0	Mt. Bailang
+1	Mt. Qi
+2	Mt. Xisai
+3	Yijing
+4	Jieqiao
+5	Guandu
+6	Dingtao
+7	Wuzhang Plains
+8	Jieting
+9	Didao
+10	Huaiyin
+11	Changban
+12	Yiling
+13	Hefei
+14	Fancheng
+15	Ruxukou
+16	Chibi
+17	Hulao Pass
+18	Hangu Pass
+19	Wu Pass
+20	Hu Pass
+21	Yangping Pass

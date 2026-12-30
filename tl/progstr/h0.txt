@@ -1,0 +1,331 @@
+00:02318a30+2	Create your own rulers and officers and play the game with them.
+00:02318a74+1	New Ruler:
+00:02318a80+1	Can found a realm in a vacant city.
+00:02318aa8+1	New Officer:
+00:02318ab4+3	Up to 3 can serve a new ruler. In Fictional mode, all new officers can also be set loose as free officers.
+01:0231c0c8+3	Rule all 46 cities and unite the land! If your ruler dies with no officer able to succeed, the game is over.
+01:0231c13c+3	Here you can read how the game works. Pick a command with the lower screen's buttons to see it explained above.
+01:0231c1bc+1	Strategy
+01:0231c1c4+2	In strategy, you raise your gold and food income and get ready for war.
+01:0231c208+5	To raise income, use [Development]. Once gold and food grow, [Conscript] soldiers and [Drill] them. Win wars, and as your cities multiply, use [Delegate] to run your strategy efficiently!
+01:0231c32c+1	Strategy Commands
+01:0231c33c+1	Military:
+01:0231c344+1@192	Build, drill and use armies
+01:0231c364+1	Personnel:
+01:0231c36c+1@192	Recruit, raise loyalty, etc.
+01:0231c390+1	Diplomacy:
+01:0231c398+1@192	Deal with other realms
+01:0231c3b0+1	Info:
+01:0231c3b8+1@192	News at home and abroad
+01:0231c3cc+1	Develop:
+01:0231c3d4+1@192	Raise gold and food income
+01:0231c3ec+1	Schemes:
+01:0231c3f4+1@192	Weaken other realms
+01:0231c408+1	Merchant:
+01:0231c410+1@192	Trade food and other goods
+01:0231c424+1	Special:
+01:0231c42c+1@192	Change tax rate and more
+01:0231c450+2	Move officers to an adjacent city of yours. They can take gold, food, weapons, etc.
+01:0231c4a4+1	A Surprising Way to Move
+01:0231c4b4+2	As you take more cities, you'll need to move officers more often.
+01:0231c4f4+3	But sending them to a distant city by way of several others takes months and months.
+01:0231c550+2	So here's a trick to "teleport" officers using [Sleeper Agent].
+01:0231c58c+4	It's simple. Plant the officer as a sleeper agent in any city at all. Then have that officer withdraw to the city you want them to go to.
+01:0231c60c+2	This way, you can reach any city in just 1 month!
+01:0231c644+2	But this method can't carry soldiers, gold or food.
+01:0231c678+2	To ship goods, you still have to use [Move] or [Transport] and take months.
+01:0231c6d0+3	Send gold, food, weapons, etc. to your own cities. The farther the city, the lower the success rate.
+01:0231c728+1	Making Transport Succeed
+01:0231c740+3	You can ship supplies with officers using [Move], or send only the goods with [Transport].
+01:0231c7b4+2	Beginners use [Transport], but bad luck can let bandits steal the load.
+01:0231c808+2	Players who know this usually carry their supplies with [Move].
+01:0231c854+3	Still, [Transport] succeeds quite often if you give it to 2 officers with high Politics.
+01:0231c8ac+2	You may think 1 officer is enough for it, but 2 make it surer.
+01:0231c8f0+2	If no officer can move, don't fret. Go ahead and try [Transport]!
+01:0231c948+3	Raise the officer's morale. With only military officers, it can run 6 months. The longer, the bigger the effect.
+01:0231c9b4+1	Why Raise Morale?
+01:0231c9c8+2	[Prepare War] under Military raises unit morale up to 100.
+01:0231ca00+2	With a streak of wins, it can climb as high as 120.
+01:0231ca40+2	At 101 morale or more, a unit's mobility goes up by 2.
+01:0231ca70+3	And when a unit at 120 morale wins, its officer's command (Land on land, Naval on water) may rise.
+01:0231cae0+3	Speaking of command: in Orthodox Mode, 70 or more lets you order an All-Out Attack.
+01:0231cb48+3	Give an officer nearing 70 command a unit with 120 morale, fight, and train that command up to 70!
+01:0231cbb0+1	When Morale Rises
+01:0231cbc4+3	[Prepare War] raises morale to 100, but it can rise even further after a battle.
+01:0231cc1c+2	So when does morale go up on the battlefield?
+01:0231cc60+2	First, by winning. Keep winning and your morale soars!
+01:0231cc9c+2	Second, by winning or drawing a duel.
+01:0231ccd4+4	Morale also often falls. Losing a war does it, of course, but so does falling into a pitfall or being caught by a scheme.
+01:0231cd5c+2	It drops if you turn down a challenge to a duel, too.
+01:0231cd98+2	Don't let your hard-won morale slip away over something silly.
+01:0231cde4+1	Morale by Reinforcements
+01:0231cdf8+2	As the game goes on, you'll often be attacked by small forces.
+01:0231ce3c+3	A few officers can drive them off at once, but here's your chance to raise unit morale!
+01:0231cea4+2	When attacked, you can call reinforcements from your adjacent cities.
+01:0231ceec+2	Even if victory looks easy, call them in anyway.
+01:0231cf1c+4	They don't need to join the attack. Just by watching, their morale rises if you win the war.
+01:0231cf90+2	It's a bit of a cheap trick to raise morale, but you can't lose.
+01:0231cfc8+2	Just watch your food use if you have lots of soldiers.
+01:0231d010+1	Attack an adjacent enemy city.
+01:0231d03c+4	Draft people into the army. Each 100 soldiers costs 10 gold and 100 food. Not allowed if population is 50,000 or less or soldiers exceed it.
+01:0231d0c4+1	How to Hire Soldiers
+01:0231d0d0+5	[Conscript] and [Recruit Soldiers] both hire soldiers, but differ. Conscripts are cheap but weak. Recruits cost a lot but are ready to fight. Use whichever your gold allows.
+01:0231d174+3	Who you assign matters, too. High War for [Conscript], high Charm for [Recruit Soldiers] gets you more men.
+01:0231d1d4+2	And 2 officers will hire more soldiers than 1.
+01:0231d228+5	Hire well-drilled, high-morale soldiers. Each 100 soldiers costs 40 gold and 200 food. Not allowed if population is 50,000 or less or soldiers exceed it.
+01:0231d2c0+1	How to Hire Soldiers
+01:0231d2cc+5	[Conscript] and [Recruit Soldiers] both hire soldiers, but differ. Conscripts are cheap but weak. Recruits cost a lot but are ready to fight. Use whichever your gold allows.
+01:0231d370+3	Who you assign matters, too. High War for [Conscript], high Charm for [Recruit Soldiers] gets you more men.
+01:0231d3d0+2	And 2 officers will hire more soldiers than 1.
+01:0231d424+6	Raise the drill and morale of an officer's troops. Drilling lifts morale only to 70. With only military officers, it can run 6 months. High drill raises attack power and mobility in war.
+01:0231d4d4+2	Redivide soldiers among a city's officers. Extras go back to the people.
+01:0231d520+4	Build warships. For war on rivers and lakes, each unit (1 officer) needs 1 ship. Only cities next to water can do this.
+01:0231d59c+1	Fast Boat
+01:0231d5ac+1	Takes 2 months and 1000 gold.
+01:0231d5d0+1	Assault Ship
+01:0231d5e4+1	Takes 4 months and 2000 gold.
+01:0231d608+1	Battleship
+01:0231d61c+1	Takes 6 months and 3000 gold.
+01:0231d64c+5	Search your city for officers. Those found become free officers. You may also find items. Military and civil officers can do it up to 2 months in a row.
+01:0231d6e0+1	Searching for Items
+01:0231d6f0+2	Items are precious things you rarely come across.
+01:0231d720+3	They help raise officers' loyalty, but best of all, they boost an officer's abilities.
+01:0231d780+3	The quickest way to get items is to beat rulers or capture officers and take theirs.
+01:0231d7e8+3	Cao Cao, for one, has several items in every scenario, so he's a ruler worth beating.
+01:0231d848+2	Items can also turn up with [Search] under Personnel.
+01:0231d888+2	The odds are very low, but try it when you've nothing else to do.
+01:0231d8d0+6	Recruit free officers in your city. With info from [Spy], you can also recruit officers in adjacent enemy cities. Method, your ruler's affinity with them and loyalty affect success.
+01:0231d998+1	Posts When Recruiting
+01:0231d9a8+2	Here's an easy trick to raise a recruit's loyalty.
+01:0231d9e4+2	But it only works if the recruit qualifies as strategist or general.
+01:0231da30+4	On recruiting, you choose their post. Make one fit for strategist a civil officer, and one fit for general a military officer.
+01:0231dac4+2	Later, use [Appoint] under Personnel to promote them to strategist or general.
+01:0231db10+3	Their loyalty will rise at that moment. It doesn't rise by a whole lot, though.
+01:0231db68+2	It's a trick that pays off when used along with [Reward].
+01:0231dba4+1	Changing Governors
+01:0231dbb0+2	Pick an officer with high Charm as governor to guard a city.
+01:0231dbec+5	But if you keep making your best officers governors as wars win you cities, soon none will be left to fight. Sending a governor to war isn't a smart move, either.
+01:0231dc9c+3	Send a governor out, and you can't give orders that month, including ones only a governor can give, like [Reward].
+01:0231dd10+2	Before sending a governor to war, swap governors with [Appoint].
+01:0231dd5c+2	But don't if it would leave only civil or military officers to give orders.
+01:0231ddb0+1	Stopping Long Orders
+01:0231ddc4+2	A catch with long orders is that you can't cancel them midway.
+01:0231ddfc+3	Order 6 months of [Farming], and it runs all 6 months even if farming hits 100 before then.
+01:0231de68+2	To stop one early, change the officer's post with [Appoint].
+01:0231deb8+2	Make a civil officer military, or a military one civil.
+01:0231def4+4	Development and military orders belong to civil and military officers each, so a new post forces the officer to drop the current job.
+01:0231df78+4	Once the order stops, use [Appoint] again to restore the old post. Then next month you can give a different order.
+01:0231dff8+1	Reward officers to raise loyalty.
+01:0231e024+2	Can give up to 100. You can give to several officers at once.
+01:0231e074+3	Only your ruler can do this. War, Intelligence, etc. rise, and loyalty rises a lot.
+01:0231e0cc+2	Costs nothing, but isn't as effective as gold or items.
+01:0231e114+1	Alms
+01:0231e11c+3	Give the people food to raise public support. That boosts gold income in month 1 and food in month 7.
+01:0231e188+5	Leave a territory's strategy to its governor. Unless the governor is a strategist or general, it's delegated automatically for good. Types: Military, Production, Adaptive.
+01:0231e22c+2	Aims to build up arms and expand your lands.
+01:0231e268+2	Aims to raise food income and grow commerce.
+01:0231e2a4+1	Acts to suit the situation.
+01:0231e2d0+6	Appoint officers to posts. If a city has several strategists, pick its chief one with [Strategist]. That one gives you all sorts of advice. Generals and strategists need a certain ability.
+01:0231e39c+1	General
+01:0231e3a4+1@192	War 85+, or War 70+ and
+01:0231e3c4+1	(Land + Naval) / 2 + Charm = 120+
+01:0231e3ec+1	Strategist
+01:0231e3f4+1@192	Politics or Int 80 or more
+01:0231e40c+1	Military Officer
+01:0231e414+1@192	Suits those with high War
+01:0231e42c+1	Can't do Development or Diplomacy.
+01:0231e450+1	Civil Officer
+01:0231e458+1@192	Suits high Int and Politics
+01:0231e478+1	Can't join in wars.
+01:0231e494+1	Governor
+01:0231e49c+1@192	Making a civil or military
+01:0231e4bc+2	officer governor delegates the city. Not allowed where your ruler governs.
+01:0231e508+2	Dismiss an officer of yours. A dismissed officer becomes a free officer.
+01:0231e554+3	Your ruler takes an item from one of your officers. That officer's loyalty drops sharply.
+01:0231e5bc+7	Ally with another realm. An alliance greatly lowers its hostility, so it's less likely to attack. You can offer terms like a gift of money. Capturing its envoy or starting a war ends the alliance.
+01:0231e69c+1	Secrets of Good Diplomacy
+01:0231e6ac+3	If you start as a minor ruler, alliances, joint operations and such with neighbors are key to survival.
+01:0231e720+1	But dealing with great powers is hard.
+01:0231e74c+3	A realm that could take you easily whenever it liked won't agree to an alliance so readily.
+01:0231e7ac+2	Bring a present then, and talks will go much more smoothly.
+01:0231e7e8+1	Presents means crossbows or horses.
+01:0231e810+3	It may seem a waste, but crossbows and horses are no use anyway until you have enough of them.
+01:0231e868+3	To win that alliance with a great power and stay safe tomorrow, don't be stingy. Give freely!
+01:0231e8e0+7	Agree to attack a city next to both realms together, within 3 months. You can offer terms, paid as promised if you win the war. Even if they agree, the other realm may not send its army.
+01:0231e9bc+3	Ask for a truce when a war drags on. If it works, the war ends and their hostility drops a little.
+01:0231ea2c+4	Ask another realm to trade food, weapons, etc. If it works, goods are exchanged on your terms and their hostility drops a little. Terms and hostility matter.
+01:0231eac8+3	Ask an ally for money or weapons. If it works, you get aid and their hostility drops a little.
+01:0231eb30+1	Making Use of Aid
+01:0231eb40+2	The big perk of an alliance is that you can get [Aid] through Diplomacy.
+01:0231eb90+2	[Aid] is like a magic money mallet, a welcome command for a poor realm.
+01:0231ebe4+3	Just plead "Please help us!" and an ally will grant it as long as it has goods to spare.
+01:0231ec50+8	Urge a realm to surrender. If it works, you get all its cities, and its ruler serves you. Its officers serve you or go free, by loyalty. National strength and the officer's nature matter.
+01:0231ed40+4	Break an alliance. Their hostility rises. Your officers' loyalty may drop. Doing this cancels joint operations.
+01:0231edc4+1	How to Lower Hostility
+01:0231edd4+2	A key to diplomacy is how hostile the other realm is.
+01:0231ee0c+2	High hostility makes deals hard to strike and invites war.
+01:0231ee58+3	If a realm you're not ready to face head-on turns hostile, you'll need a plan to cool it down.
+01:0231eecc+2	[Alliance] is the basis, but [Joint Operation] is enough to cut hostility.
+01:0231ef20+5	Slip an officer into an enemy city to get info. The longer, the more you learn. Military and civil officers can do this up to 6 months in a row.
+01:0231efb0+1	View your officers' data.
+01:0231efd4+4	View data on territories, enemy cities and officers. Enemy cities can't be seen unless you've got info with [Spy].
+01:0231f04c+1	See all your territories in a list.
+01:0231f07c+1	See battlefields and their owners.
+01:0231f0ac+3	Check your city's specialty item. Meet the conditions and [Search] to get it.
+01:0231f11c+1	View the realm map.
+01:0231f144+4	Raise your city's Land Development to boost food income. More gold (up to 100 a month) and a longer period mean a bigger effect.
+01:0231f1bc+6	Raise your city's Farming to boost food income. Farming drops to 0 after July's harvest. More gold (up to 100 a month) and a longer period mean a bigger effect.
+01:0231f264+4	Raise your city's Flood Control and Irrigation. High Irrigation boosts food income. More gold (up to 100 a month) and time help.
+01:0231f2ec+1	Raising Irrigation
+01:0231f2fc+2	Irrigation shows only on info screens, so it's easy to forget.
+01:0231f33c+4	But like Land Development and Farming, it greatly affects food income. It rises through [Flood Control] under Development, just as that rating does.
+01:0231f3b8+3	But if Irrigation starts out below Flood Control, it may not catch up even when that hits 100.
+01:0231f428+6	At Flood Control 100 you may think you're done, but Irrigation may still have room to grow. If you want even a bit more food, keep on with [Flood Control] and fill out your Irrigation!
+01:0231f4ec+3	Irrigation means bringing water to the fields. Till all you like, crops won't grow without water.
+01:0231f554+4	Raise your city's Commerce to boost gold income. More gold (up to 100 a month) and a longer period mean a bigger effect.
+01:0231f5c4+1	Commerce Targets
+01:0231f5d4+2	Most city stats max out at 100, but Commerce goes all the way to 9999!
+01:0231f620+3	Development and Flood Control hit 100 in a few years, but the game will end before Commerce maxes.
+01:0231f680+2	You needn't max it. Over 1000 already brings solid income.
+01:0231f6cc+2	Get it to 2000 and you'll never struggle for money again.
+01:0231f70c+2	Of course, how long to keep at it depends on the situation.
+01:0231f74c+2	In a key city, high costs may leave even 2000 not enough.
+01:0231f794+2	Still, as an early goal, raising it to 1000 will do.
+01:0231f7d8+2	Beginners, aim for that figure when you run [Commerce].
+01:0231f810+1	The Sleeper's Poison
+01:0231f81c+6	Send your officers (loyalty 100 only) to other cities as free officers. Once hired, they're sure to defect in war. A civil officer lets you see that city's info once every 2 months.
+01:0231f8d4+1	Recruiting a Sleeper Agent
+01:0231f8e8+3	If you lure away an officer with [Recruit] and they have soldiers, you get the soldiers too.
+01:0231f954+2	Here's a sure trick to steal another realm's soldiers this way.
+01:0231f99c+2	You usually call a planted officer home using [Withdraw].
+01:0231f9ec+2	But you can also lure that officer away with [Recruit].
+01:0231fa20+2	Unless they've truly defected to their host, this never fails.
+01:0231fa6c+3	So use [Recruit] once your sleeper has been given soldiers, and they'll come home, troops and all!
+01:0231fadc+2	It's handy early on, when soldiers are scarce.
+01:0231fb20+7	Urge an officer in an adjacent enemy city to defect. If it works, their loyalty drops, and within 3 months they're sure to switch sides in war. You need info from [Spy] to do this.
+01:0231fbec+2	Your ruler's Charm and their loyalty and nature matter too.
+01:0231fc38+8	Send a forged letter to an officer in an adjacent enemy city to split them from their ruler. If it works, their loyalty drops. You need info from [Spy]. Both chief strategists' Intelligence also affects success.
+01:0231fd24+1	Making a Forged Letter Work
+01:0231fd38+4	Even a strategist with Int in the 90s, given an item that raises it past 100 (like Mengde's Book), gives 100% accurate advice on [Recruit] and schemes.
+01:0231fdd0+3	Make one such "super strategist" and keep them by your ruler. They're sure to come in handy.
+01:0231fe2c+4	For instance, keep canceling a scheme until your strategist agrees, wait for "It should work," then go ahead. You'll succeed every time.
+01:0231fec8+2	Still, schemes other than [Sleeper Agent] don't succeed easily.
+01:0231ff10+3	Save all that eager canceling for [Forged Letter], which has a somewhat higher success rate.
+01:0231ff74+1	Rival Tigers
+01:0231ff80+5	Set two other realms fighting. If it works, their rulers grow hostile and war is likelier. Both chief strategists' and the foreign ruler's Int also affect success.
+01:02320030+5	Urge an officer in an adjacent enemy city to rebel. If it works, they rise in revolt. You need info from [Spy] to do this. Their loyalty and nature also affect success.
+01:023200f0+3	Sell food, or buy weapons (crossbows, heavy ones) and horses. Not possible in cities without merchants.
+01:0232014c+1	Sell Food: sells food.
+01:0232016c+1	Smart Deals with Merchants
+01:0232017c+3	Units with crossbows, heavy crossbows or horses are a must for winning battle after battle.
+01:023201d0+2	But early on, you can rarely afford to stock up on them.
+01:02320208+1	You'll fight with infantry for a while.
+01:02320234+2	Buy them in bulk once development has raised your gold income.
+01:0232027c+2	When buying, send an officer with high Charm to handle it.
+01:023202b8+2	It may seem any officer gets the same deal, but not so!
+01:02320304+3	A charming officer buying crossbows or horses may get a few extra thrown in for free.
+01:02320364+1	Guess merchants size people up, too.
+01:02320388+2	It's no big trick, but you'll feel you've come out ahead!
+01:023203c4+3	Sell food, or buy weapons (crossbows, heavy ones) and horses. Not possible in cities without merchants.
+01:02320420+1	Buy Food: buys food.
+01:02320440+1	Smart Deals with Merchants
+01:02320450+3	Units with crossbows, heavy crossbows or horses are a must for winning battle after battle.
+01:023204a4+2	But early on, you can rarely afford to stock up on them.
+01:023204dc+1	You'll fight with infantry for a while.
+01:02320508+2	Buy them in bulk once development has raised your gold income.
+01:02320550+2	When buying, send an officer with high Charm to handle it.
+01:0232058c+2	It may seem any officer gets the same deal, but not so!
+01:023205d8+3	A charming officer buying crossbows or horses may get a few extra thrown in for free.
+01:02320638+1	Guess merchants size people up, too.
+01:0232065c+2	It's no big trick, but you'll feel you've come out ahead!
+01:02320698+3	Sell food, or buy weapons (crossbows, heavy ones) and horses. Not possible in cities without merchants.
+01:023206f4+1	Buy Crossbows: buys crossbows.
+01:02320710+1	Smart Deals with Merchants
+01:02320720+3	Units with crossbows, heavy crossbows or horses are a must for winning battle after battle.
+01:02320774+2	But early on, you can rarely afford to stock up on them.
+01:023207ac+1	You'll fight with infantry for a while.
+01:023207d8+2	Buy them in bulk once development has raised your gold income.
+01:02320820+2	When buying, send an officer with high Charm to handle it.
+01:0232085c+2	It may seem any officer gets the same deal, but not so!
+01:023208a8+3	A charming officer buying crossbows or horses may get a few extra thrown in for free.
+01:02320908+1	Guess merchants size people up, too.
+01:0232092c+2	It's no big trick, but you'll feel you've come out ahead!
+01:02320968+3	Sell food, or buy weapons (crossbows, heavy ones) and horses. Not possible in cities without merchants.
+01:023209c4+1	Buy Heavy Crossbows: buys them.
+01:023209e4+1	Smart Deals with Merchants
+01:023209f4+3	Units with crossbows, heavy crossbows or horses are a must for winning battle after battle.
+01:02320a48+2	But early on, you can rarely afford to stock up on them.
+01:02320a80+1	You'll fight with infantry for a while.
+01:02320aac+2	Buy them in bulk once development has raised your gold income.
+01:02320af4+2	When buying, send an officer with high Charm to handle it.
+01:02320b30+2	It may seem any officer gets the same deal, but not so!
+01:02320b7c+3	A charming officer buying crossbows or horses may get a few extra thrown in for free.
+01:02320bdc+1	Guess merchants size people up, too.
+01:02320c00+2	It's no big trick, but you'll feel you've come out ahead!
+01:02320c3c+3	Sell food, or buy weapons (crossbows, heavy ones) and horses. Not possible in cities without merchants.
+01:02320c98+1	Buy Horses: buys horses.
+01:02320cb8+1	Smart Deals with Merchants
+01:02320cc8+3	Units with crossbows, heavy crossbows or horses are a must for winning battle after battle.
+01:02320d1c+2	But early on, you can rarely afford to stock up on them.
+01:02320d54+1	You'll fight with infantry for a while.
+01:02320d80+2	Buy them in bulk once development has raised your gold income.
+01:02320dc8+2	When buying, send an officer with high Charm to handle it.
+01:02320e04+2	It may seem any officer gets the same deal, but not so!
+01:02320e50+3	A charming officer buying crossbows or horses may get a few extra thrown in for free.
+01:02320eb0+1	Guess merchants size people up, too.
+01:02320ed4+2	It's no big trick, but you'll feel you've come out ahead!
+01:02320f10+5	Abandon your realm and roam from city to city. While wandering, only [Move] and [Info] work. Enter a vacant city to raise your banner there.
+01:02320f94+4	Have Hua Tuo, when in a city, heal your officers. If Hua Tuo isn't there, you can have officers search for him.
+01:02321010+3	Collect gold and food from the people, except in months 1 and 7. It lowers public support.
+01:0232106c+2	Change the tax rate for the gold and food income in months 1 and 7.
+01:023210a0+1	Setting the Tax Rate
+01:023210ac+2	"Four public, six private" means 40% of income goes to the ruler as tax.
+01:023210f4+2	In Sangokushi DS terms, that's a 40% tax rate.
+01:02321128+2	In normal play, you won't need to worry much about [Tax Rate].
+01:02321164+2	It varies a bit by city, but is mostly around 40%.
+01:023211a8+2	That's because over 40%, the people may rise in revolt.
+01:023211ec+2	A revolt sends a city's development and more plunging.
+01:02321224+2	No need to change [Tax Rate], but lower it if it's over 40%.
+01:0232126c+1	Take that as your basic rule.
+01:02321290+1	Rules of War
+01:023212a0+8	There are sieges and field battles. Both give turns 3 times a day: morning, noon and night. On your turn, direct units with war commands. Field battles have a 20-day limit. A siege becomes a long war after 10 days and goes on next month.
+01:023213a0+3	Spend mobility to move. The mobility needed depends on the terrain you cross.
+01:023213f8+1	Normal
+01:02321400+1	Attack an adjacent enemy unit.
+01:02321428+1	Number of Pitfalls
+01:02321438+3	When an enemy invades, a strategist you send out may advise you to dig pitfalls.
+01:023214a0+2	It's a kind of scheme: enemy units that fall in lose soldiers.
+01:023214f0+2	The chance to dig them depends on the strategist's Int.
+01:02321524+2	The higher the Int, the likelier you'll get the advice.
+01:02321558+3	Int also sets how many you can dig: 5 at 100 or more, and 6 at 106 or more.
+01:023215b8+3	And if you fall into one, the higher the unit commander's Int, the less damage you take.
+01:02321614+2	Expect pitfalls when you attack a city with a strategist.
+01:02321650+1	Beating Pitfalls
+01:02321660+1	Pitfalls are a headache for attackers.
+01:02321690+3	You bring a huge army, then lose men before even reaching the enemy. It's so disheartening!
+01:023216f4+2	And it's pitiful to watch a brave officer's unit blunder right into a hole.
+01:02321744+2	So here's one way to deal with pitfalls.
+01:02321770+2	Make a unit with very few soldiers and send it ahead.
+01:023217b0+2	With so few men, it's no great loss if it falls in.
+01:023217ec+2	The others follow in its path and stay out of the holes.
+01:0232182c+2	Tough luck for that unit's leader, but it's all for victory!
+01:02321880+1	Using Crossbow Units
+01:02321890+2	Crossbow units, which strike from afar, are very useful.
+01:023218d0+3	But they have a flaw. Their arrows are limited, so in a long war they run out.
+01:02321948+2	In a long war, though, you can get around this flaw.
+01:02321978+2	Pull your crossbow units back before the next month starts.
+01:023219b4+3	Send them back in as reinforcements next month: they're restocked and can shoot from afar again!
+01:02321a28+3	Attack mainly with crossbows this way, and you can even win with hardly any losses.
+01:02321a88+2	Just don't pull back the units carrying your food.
+01:02321ad4+1	Fighting on Water
+01:02321ae4+3	Unlike land battles, a ship set ablaze keeps burning until you use [Firefighting].
+01:02321b58+2	Even on water, fire is the key that decides victory.
+01:02321bac+2	You can close in and use [Fire], but fire arrows shine here.
+01:02321bf0+3	Stop the foe with fire arrows from afar, and while they fight the flames, surround them and strike!
+01:02321c68+3	A fire arrow counts as 2 arrows. So if you can shoot 14 normal arrows, you get 7 fire arrows.
+01:02321ccc+2	On water, always bring crossbows and smash foes with fire!
+01:02321d14+1	Beware Enemy Schemes
+01:02321d24+2	Along with pitfalls, schemes are a bane for attackers.
+01:02321d5c+4	Even with mighty warriors, if the defender has a strategist, [Infighting] may turn you on your own side, or [False Order] may halt your advance.
+01:02321df4+4	To avoid this, first check whether the city has a strategist. If so, it's wise not to send out officers with low Intelligence.
+01:02321e78+3	If you must, keep them away from friendly units as much as you can to avoid [Infighting].

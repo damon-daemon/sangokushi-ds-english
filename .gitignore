@@ -1,0 +1,30 @@
+# Never commit Koei's data: ROMs, saves, savestates, extracted script, build output
+*.nds
+*.sav
+*.ml[0-9]
+*.dsv
+*.xdelta
+*.bps
+*.ips
+build/
+script/
+
+# Local environment
+.venv/
+__pycache__/
+*.pyc
+
+# Release packages (attach to GitHub Releases instead)
+release/
+
+# Local instructions for AI-assisted sessions (machine-specific)
+CLAUDE.md
+work/
+# Local translation notes (Japanese terms)
+notes/
+
+# Fonts copied in for the build
+fonts/
+
+# Claude Code local state
+.claude/

@@ -1,0 +1,271 @@
+A9:02172a34	In Pingyuan lived a man named Zhang Jiao,\na follower of the Yellow Emperor and\nLaozi, master of the Way of Great Peace.
+A9:02172a78	Zhang Jiao was said to be skilled at\ncuring the sick with charms and holy\nwater, so many people flocked to him.
+A9:02172ad8	In time, his believers began to look\nto Zhang Jiao to save them from misrule.
+A9:02172b14	The faithful cried out as one:\n"The Azure Sky is dead, the Yellow rises!\nIn jiazi, great fortune for the realm!"
+A9:02172b60	The flames of war soon engulfed China:\nthe Yellow Turban Rebellion.
+A9:02172b9c	In 189, Emperor Ling died, and Emperor Shao,\nnephew of General He Jin, took the throne.
+A9:02172bd8	The eunuchs, at odds with He Jin, plotted\nto assassinate him.
+A9:02172c08	He Jin, blaming eunuchs for the rot at court,\ncalled the lords to Luoyang to purge them.
+A9:02172c50	But He Jin fell into the eunuchs' trap\nand was assassinated.
+A9:02172c84	Seizing military power amid the chaos\nwas Dong Zhuo, one of the lords who\nhad been summoned.
+A9:02172cd0	Dong Zhuo won over the mighty Lu Bu,\nseized the state's arms and treasure,\nand ran wild with tyranny.
+A9:02172d28	Lord Cao Cao sent out a call to arms and\nraised a coalition against Dong Zhuo.\nSo began the age of warlords.
+A9:02172d90	Even Dong Zhuo, tyrant to the last, met\nhis end at the hands of Lu Bu.
+A9:02172dc8	In Xuzhou, Tao Qian died, and Liu Bei\nwas entrusted with the province.
+A9:02172df0	Sun Ce broke away from Yuan Shu and set\nout to pacify Hedong.
+A9:02172e18	Lu Bu, now a wanderer, roamed Yan\nProvince and waged war on Cao Cao.
+A9:02172e54	Yuan Shao and Cao Cao:\ntwo great powers\nclashed at Guandu.
+A9:02172e80	Yuan Shao, who slew Gongsun Zan and took\nthe north. Cao Cao, master of the center\nwith the Emperor. The realm was at stake.
+A9:02172ed4	Meanwhile, Liu Bei, having lost his land,\nhad taken shelter with Liu Biao.
+A9:02172f08	Victorious at Guandu, Cao Cao pushed\ninto the north and took most of it\ninto his grasp.
+A9:02172f4c	Cao Cao turned his next aim south and\nbegan his southern campaign.
+A9:02172f78	Zhuge Liang, won as strategist by three\nhumble visits, urged a realm split in\nthree and sought to bring it about.
+A9:02172fd4	Though crushed at Chibi, Cao Cao grew his\nrealm and now held even mightier power\nthan before.
+A9:0217301c	Yet Cao Cao too fell ill and died, and\nhis son Cao Pi succeeded him.
+A9:02173048	Cao Pi forced Emperor Xian to abdicate,\nended the Han, and founded Wei.
+A9:0217307c	And Guan Yu,\nthe peerless warrior, perished\nat the hands of Lu Meng of Wu.
+A9:021730b4	Liu Bei, his fury unquenched, marched\non Wu to avenge Guan Yu.
+A9:021730e4	With Zhuge Liang gone, the realm settled\nfirmly into three kingdoms, and the\nyears simply passed.
+A9:0217312c	Jiang Wei, heir to Zhuge Liang's will,\naims once more to bring down Wei.
+A9:02173280	Brother, Lord He Jin has been named\nGeneral-in-Chief against the Turbans.
+A9:021732b4	Let us follow Lord He Jin and punish\nthose rebels!
+A9:021732e4	The Yellow Turbans are no mere bandits.\nLet's raise many volunteers and gather\nable men.
+A9:02173330	True, the Turbans are strong... Zou Jing,\ngather able free officers!
+A9:02173364	Sir!
+A9:0217336c	Those rebels dare to draw bows against the\nEmperor? Raise the troops!
+A9:0217339c	Father!\nLet me join the expedition too.\nI'm sure I can be of use!
+A9:021733dc	Well said!\nWe'll root out the Yellow Turbans!!
+A9:0217340c	Brother, many of the people long for you\nto depose the Emperor and\nbuild a new age.
+A9:02173450	Those who side with you, Brother, wear\nyellow cloth on their brows and await\nthe hour to rise.
+A9:02173490	Now we topple this rotten court and rule\nthe world by the Great Peace!\nBelievers! Rise up!!
+A9:021734e0	By imperial command! We sweep away the\nTurbans infesting every land!
+A9:02173510	Zhang Jiao seems to hold Pingyuan, Zhang Bao\nPuyang, and Zhang Liang Xuchang.
+A9:0217354c	Lu Zhi, Huangfu Song, Zhu Jun!\nCrush the Yellow Turbans at once!
+A9:02173588	That He Jin... Empress's brother or not,\nto be General-in-Chief...
+A9:021735b4	For now, let's obey He Jin.\nSoon the realm will fall into chaos.
+A9:021735f0	Our army is still weak.\nWe'll hold back against the Turbans and\nconserve our strength!
+A9:02173638	The Turbans are spreading everywhere.\nShall we head for the center too?
+A9:02173670	Our strength can't beat He Jin yet.\nFor now, let's quell the Turbans and\nbide our time.
+A9:021736c4	By imperial command, crush the Turbans!\nNever forgive those who defy the court!
+A9:02173700	I hear the Emperor named He Jin\ngeneral against the Yellow Turbans.
+A9:02173734	The capital will be turbulent from\nnow on.
+A9:02173758	We too had best keep faith with\nthe court.
+A9:02173784	With my elite White Horse riders, I too\nshall aim for the realm!
+A9:021737b0	With a force this large, we must choose\na leader of the alliance.
+A9:021737e8	Lord Yuan Shao, of a house of four\ngenerations of high ministers, is fit.\nPlease lead our alliance.
+A9:0217383c	Very well, I accept. With our coalition,\nwe shall surely destroy the traitor\nDong Zhuo!
+A9:0217387c	We three, Liu Bei, Guan Yu and Zhang Fei,\nthough of different surnames, here swear\nto be brothers!
+A9:021738d0	Though we were not born on the same day,\nmonth and year, may we die on the same\nday, month and year!
+A9:02173924	Gods of heaven and earth,\nwitness our resolve!
+A9:0217394c	Now we are sworn brothers. United in one\npurpose, let us join our strength and\nsave the people!
+A9:0217399c	Let us brothers set this chaotic land\nto rights with our own strength.
+A9:021739cc	Now's the time for us to stand up!\nMy arms are itching!!
+A9:021739fc	Dong Zhuo, Cao Cao, Gongsun to the north...\nAll I can do now is turn to\nLord Yuan Shao.
+A9:02173a40	Master Xu Shao, what sort of man\ndo you take me to be?
+A9:02173a74	In times of order, an able minister.\nIn times of chaos, a cunning hero.
+A9:02173ab0	Heh heh... a hero of chaos? This land will\nsoon fall into disorder. Then I, Cao Cao,\nshall stand at the top.
+A9:02173b08	That Liu Bei is a splendid man of\nstrong purpose.
+A9:02173b3c	The lords seem restless.\nHave measures been taken?
+A9:02173b68	Yes. But I hear they're a rabble without\norder. We have the peerless Flying General.\nPlease rest easy.
+A9:02173bd0	Heh heh, so we do.\nLu Bu, I'm counting on you.
+A9:02173c00	Like my ancestor Confucius, I too wish to\nleave my name to the world.
+A9:02173c30	With so few troops and talents, I can only\nentrust the Qiao bloodline to the two\nQiao sisters.
+A9:02173c78	I've no love of fighting.\nPure conversation is enough for me.
+A9:02173ca0	Cao Cao's call to arms is driving the\nworld into chaos. My lord, don't let\nthis chance slip.
+A9:02173cf4	Hmph! If I heeded your advice, Master Xu\nShao would laugh at me!
+A9:02173d28	The world is in turmoil.\nWhat should we do?
+A9:02173d50	Dong Zhuo's misrule can hardly reach all\nthe way here to Kuaiji. Let us first aim\nto build up our state.
+A9:02173da4	Indeed. While the hot-blooded wear each\nother down, we'll gain the strength to\nmatch them.
+A9:02173dec	Lord Yuan Shu, Liu Biao has refused to\nlend us food.
+A9:02173e18	What?! I play humble and he gets cocky!\nI'll show him what's what!!
+A9:02173e6c	Lord Liu Biao, Sun Jian seems to be\nmaking suspicious moves.
+A9:02173e98	Tell Jiangxia to strengthen the coastal\ndefenses.
+A9:02173ec0	My lord, an order has come from Lord\nYuan Shu to conquer Jing Province.
+A9:02173ee4	Taking Jing is just what I wished for.\nI shall gladly accept.
+A9:02173f18	Bringing peace to the people of Shu is a\nruler's duty.\nBear that well in mind.
+A9:02173f54	Yes, Father.
+A9:02173f60	Traitor Dong Zhuo! I, Ma Teng, of Ma\nYuan's blood, will bring you to justice!
+A9:02173f98	Damn Yuan Shao, taking Ji Province and\nnow seeking to seize our land too!
+A9:02173fc8	Right is on Lord Gongsun Zan's side.\nMy sword will drive Yuan Shao back.
+A9:02174000	Now that we hold Ji Province, once Gongsun\nZan falls, nothing can surpass our land.
+A9:02174050	First we must break Gongsun Zan's White\nHorse riders.
+A9:0217407c	How am I to check Cao Cao, who makes light\nof the Emperor...?
+A9:021740b8	My lord,\nthere's a report that Sun Ce was seen\nscouting alone.
+A9:021740f4	Sun Ce, alone?\nDo you expect me to believe that?!
+A9:02174128	I've raised my banner,\nbut I can do nothing with so few troops.
+A9:02174150	Don't worry. My lord is bound to grow great.\nWar isn't measured by the number of men.
+A9:02174198	Sun Ce seems to have begun his push into\nJiangdong.
+A9:021741bc	He's still weak,\nbut not to be underestimated.
+A9:021741e0	My brother has taken Ji and soars like\nnothing can stop him!\nI mustn't fall behind!!
+A9:02174224	Dong Zhuo may be down, but next comes\nCao Cao... The strife goes on.
+A9:02174258	Father! With Dong Zhuo dead,\nlet's march out too!!
+A9:02174288	The soldiers of Liang are tough.\nThey're a match even for Cao Cao.
+A9:021742b4	My sons have grown up strong too.\nPerhaps it's time I stepped down...
+A9:021742ec	I've protected the Emperor and gained\nLuoyang. All that's left is to scatter\nDong Zhuo's remnants!
+A9:0217433c	Jia Xu is among the remnants.\nDon't take them lightly.
+A9:02174368	I've lost my land, and no one\ntakes my side. What should I do?
+A9:0217439c	How about Xuzhou?
+A9:021743b4	Liu Bei, eh? With a soft touch like that,\nI could even turn the tables and seize\nXuzhou.
+A9:021743f0	Life needs the Way of the Celestial Masters.
+A9:0217440c	We're a candle in the wind now.\nShould we leave and turn bandit...?
+A9:0217444c	Please rest easy.\nI'll have Cao Cao dancing in the palm of\nmy hand.
+A9:02174484	Lord Liu Bei, this is my last wish:\ntake good care of this land.
+A9:021744bc	What are you saying?\nPull yourself together.
+A9:021744d8	We beg you too. To survive these troubled\ntimes, we need the strength of someone\nlike you, Lord Liu Bei.
+A9:02174530	Brother, your decision?
+A9:02174540	Very well, Lord Tao Qian. Humble as my\npowers are, I'll devote myself to the\npeople of Xuzhou.
+A9:02174588	So Liu Bei has gained Xuzhou.\nAs a kinsman, I couldn't be happier.
+A9:021745bc	Sun Ce! I, the Virtuous King of Eastern Wu,\nshall crush your ambition!
+A9:02174608	Guan Yu! This is for Yan Liang!\nTake that!!
+A9:0217462c	To repay my debt to Lord Cao,\nI cannot lose!\nHah!
+A9:02174668	Guh... s-so strong...
+A9:02174680	First Yan Liang, now Wen Chou...?\nFall back! Fall back!!
+A9:021746ac	Lord Liu Bei, I've come as promised.\nPlease let me join,\neven in the lowest seat.
+A9:021746fc	Oh, with a fine general like you as my\ncompanion, I'm heartened. Zhao Yun, walk\nthe road with me.
+A9:02174750	You're too kind.\nI'll guard you, Lord Liu Bei,\nuntil my life ends.
+A9:0217478c	When Guandu is settled, the winner will be\nan enormous power.
+A9:021747bc	A threat to us before long.
+A9:021747d8	I cannot let the great state my brother\nbuilt decline in my time.
+A9:02174810	While Cao Cao and Yuan Shao wear each other\ndown, let's work on building our strength.
+A9:02174850	By felling Yan Liang and Wen Chou at Guandu\nI've earned my merit. Allow me to\nreturn to my lord.
+A9:021748a8	To be served so devotedly by a general as\nfine as you... I envy Liu Bei.
+A9:021748f0	Next we meet as foes. Farewell.
+A9:02174910	Liu Qi or Liu Cong:\nwhich should be my heir...?
+A9:0217493c	Lord Liu Qi is sickly and hardly fit to\nrun the state.
+A9:0217496c	Can I really take my father's place...?
+A9:0217498c	A state exists for the sake of its people.
+A9:021749a8	Big brother! It's always Kongming, Kongming\nwith you. It sets a bad example!
+A9:021749e0	Enough, Zhang Fei. Kongming and I are like\nfish and water. Without water, the fish\ncannot live.
+A9:02174a1c	If you feel that strongly, we'll say\nno more.
+A9:02174a50	Once Cao Cao finishes his southern drive,\nhe'll push on to Hanzhong and Xiliang.
+A9:02174a8c	Zhou Yu, I can't decide: surrender or fight?\nTell me your view.
+A9:02174ac8	And who urges you to surrender?
+A9:02174af0	Zhang Zhao and his lot.
+A9:02174afc	Cao Cao holds the Emperor and commands the\nrealm by edict. If we defy him, we'll be\nbranded rebels.
+A9:02174b4c	Our only shield is the Yangtze, while Cao\nCao has a million men. We can hardly hope\nto win.
+A9:02174ba8	Scholars' talk! Cao Cao is a traitor to Han,\nabusing the Emperor's authority for his\nown ambition.
+A9:02174bfc	Nor is war won by numbers alone.\nWe have the lay of the land and elite\ntroops.
+A9:02174c44	Give me a few thousand elite troops, and\nI'll break Cao Cao,\neven at the cost of my life!
+A9:02174c98	Is my mother safe?
+A9:02174cb0	Xu Shu, your mother lives wanting for\nnothing. From now on, serve me and be a\ngood child to her.
+A9:02174d08	Yes...
+A9:02174d14	Under Liu Zhang, Yi Province will sooner\nor later be swallowed by Cao Cao.
+A9:02174d4c	Is there no hero who can rule\nYi Province?
+A9:02174d7c	Then there's none but Lord Liu Bei.\nHe is truly the hero of the realm.
+A9:02174dbc	Yes.\nFor the people's sake too, we must hurry.
+A9:02174de0	If Liu Bei's army attacks,\nwe won't last a moment.
+A9:02174e14	Nonsense! I'll scatter the likes of\nLiu Bei!!
+A9:02174e44	I hear one under Liu Bei shares my home and\nsurname. I'd like to meet\nthat person once.
+A9:02174e90	For the people of the world,\nI must become King of Hanzhong.
+A9:02174ebc	Ah, if Liu Bei attacks,\nwhat am I to do...?
+A9:02174eec	Why do you waver?\nOf course we fight!!\nRight, Xing Daorong?
+A9:02174f2c	To me, Liu Bei is like a babe.\nI'll surely drive him back.
+A9:02174f70	Liu Bei, who defies Lord Cao Cao, seems\nbent on making all of Jing Province\nhis own.
+A9:02174fb4	They say Liu Bei has Guan Yu, a hero even\nLord Cao Cao admires. Given the chance,\nlet me fight him.
+A9:02175014	Very well. Show me your valor.
+A9:02175040	My lord! Attacking Wu out of private\ngrudge betrays righteousness.\nPlease reconsider!
+A9:02175080	Say nothing, Kongming...\nThat is how deep my grief is\nat losing Guan Yu.
+A9:021750c0	Ignore the Peach Garden oath and attack\nWei? I can't do that!\nThis is Guan Yu's memorial war!!
+A9:0217510c	An imperial decree.\nKing, receive it with reverence.
+A9:02175134	Of old, Emperor Yao yielded to Shun, and\nShun to Yu... Heaven's mandate never rests;\nit goes to the virtuous.
+A9:02175198	Yao did not hoard the throne, and his name\nlives. We secretly admire him.\nLike Yao, We now yield the throne to you!
+A9:021751f8	Ha! Though I lack virtue and talent,\nif it is Heaven's mandate,\nI humbly accept.
+A9:02175244	The Liu clan... As they say,\n"Heaven has not two suns, nor earth two\nkings."
+A9:02175278	Having yielded the throne, you too are but\na subject. Kneel before the new Emperor\nand await his word.
+A9:021752dc	This too is Heaven's will...\nIt cannot be helped...
+A9:02175300	Then the former Emperor Liu Xie is made\nDuke of Shanyang. Depart this very day!
+A9:02175334	...Yes.
+A9:02175340	Hmm, Liu Bei's host is formidable. With Lu\nMeng gone, whom can I entrust?
+A9:0217537c	Lord Lu Meng named Lu Xun as successor.
+A9:021753a0	If Lu Meng chose him as successor,\nperhaps he'll do.
+A9:021753c8	Lu Xun!\nI name you Grand Commander!\nMeet the army of Shu!!
+A9:021753fc	Yes, sir!\nI'll surely bring you Liu Bei's head.
+A9:02175428	Gahaha! Be ruled by the Han? Never!\nI'll teach them our strength!
+A9:02175470	It seems everyone has gathered...
+A9:02175494	Jiang Wei.\nWhen I die, do not announce mourning.\nWithdraw the troops in secret.
+A9:021754cc	If Sima Yi learns I'm dead,\nhe'll seize the chance and strike.
+A9:02175508	Then use the figure I've had prepared, and\nact as though I were alive.
+A9:0217555c	Yes...\nAs you wish.
+A9:02175578	See, that is my star.\nWhen it falls, I die.\nWatch it well.
+A9:021755bc	Ah!\nThe star...!
+A9:021755d0	Lord Liu Bei, I could not restore the Han...\nForgive me. I come to your side now...
+A9:0217562c	Chancellor!\nOh, the Chancellor...
+A9:02175644	The Chancellor has passed away...
+A9:02175660	Kongming's star has fallen! A Shu army\nwithout Kongming is nothing to fear!\nAll forces, sally forth!!
+A9:021756ac	Raaah!!
+A9:021756b8	Th-that's Kongming!\nHe's alive!!\nFall back, fall back!
+A9:021756f4	The enemy is wavering!\nCharge!!
+A9:02175718	Wei and Shu fight on, while Wu has long\nknown peace. But don't neglect the drilling\nof our troops.
+A9:02175764	Lord Sun Deng is wise. With Lord Sun Deng,\nWu will surely be secure.
+A9:02175798	Indeed, I have high hopes!
+A9:021757b0	I'll devote myself to government\nto live up to Father's hopes.
+A9:02175828	Let the realm know we'll never forgive\nanyone who draws a bow on the court!
+A9:02175860	Lord Yuan Shao! Now is our chance to take\nDong Zhuo's head!\nOrder a full assault!!
+A9:02175898	Dong Zhuo's troops are high in morale, and\nthey have Lu Bu. It's too soon for a full\nassault, Lord Cao Cao.
+A9:021758d8	If we miss this chance, we can never stop\nDong Zhuo's army!
+A9:0217590c	If you insist so much, then fight with\nyour own troops alone.
+A9:02175940	Then I'll fight on\nwith my own men!\nFarewell!!
+A9:02175974	We're a small state now,\nbut we'll grow from here.\nAll of you, follow me!
+A9:021759b8	First let's subdue Yang Province and build\nour base.
+A9:021759e0	Without Yan Liang and Wen Chou, their side\nhas the better generals.
+A9:02175a14	But Cao Cao's army seems pressed to find\nfood. Drawing it into a long war would\nbe wise.
+A9:02175a68	Yes. Let us fight a battle worthy of the\ngreat name of Yuan.
+A9:02175a90	That such famed generals should gather to\nme: could it be\nthe will of Heaven?
+A9:02175acc	Lord Liu Bei, now is the time to carry out\nthe plan to split the realm in three.
+A9:02175afc	First let's pacify Yi Province and Hanzhong,\nand stand against Cao Cao.
+A9:02175b34	The Han folk\naren't fit to lick our boots.
+A9:02175b58	With your might, you can take the whole\ncontinent.
+A9:02175b80	Luoyang, Xuchang, Chengdu, Jianye: I'll\nseize every major city!
+A9:02175bb8	First let's make that hateful Kongming\nkneel before us!!
+A9:02175bec	To fulfill the Chancellor's wish,\nI'll give it everything I have.
+A9:02175c1c	Restore our troops, worn out by two\nNorthern Expeditions!
+A9:02175ca0	First, let me explain what's special about\nDS Original Mode.
+A9:02175cdc	In DS Original Mode, you can use many\n[Tactics] in war, under [Attack] and\n[Scheme].
+A9:02175d38	Now then, let me tell you about\n[Tactics].
+A9:02175d60	You can use them according to an officer's\nown abilities and the four attribute\nlevels in their data.
+A9:02175db4	Using strategy commands earns experience\nand raises attribute levels.\nThen you can learn them.
+A9:02175e08	The [Tactics] learned depend on which\ncommands you use. It's worth trying\nall sorts.
+A9:02175e64	Now, using a [Tactic] takes the [Morale]\nthat each one calls for.
+A9:02175e9c	[Morale] can be raised ahead of time with\nthe [Drill] and [Prepare War] commands.
+A9:02175ee4	It also recovers little by little each turn\nof a war.
+A9:02175f18	It also shifts with the number of adjacent\nfriends and foes, and [Tactic] effects.
+A9:02175f58	Naturally, winning a war raises [Morale]\ngreatly.
+A9:02175f88	As you see, [Morale] is very important for\ndoing well in the game.
+A9:02175fcc	Besides [Tactics], fine officers have\n[Traits] matching their own\nabilities.
+A9:02176018	[Traits] are always at work in war without\nusing any [Morale].
+A9:02176050	If a free officer in your land has a\n[Trait], you'd do well to recruit them\neagerly.
+A9:021760a8	Those are the main features of DS Original\nMode.\nKeep them in mind and unite the land!
+A9:021760f8	%s has unified the realm!
+A9:02176110	Lord %s! Congratulations!\nNo one is left to stand in our way!
+A9:02176150	The people of the whole land praise Lord\n%s's great deed.
+A9:02176178	The long age of war ends here.\nA new era begins!
+A9:021761b0	You've achieved the goal of\n"Quell the Yellow Turbans"!
+A9:021761d8	Lord He Jin!\nWe've put down all the Yellow Turbans!
+A9:021761fc	From now on, under Lord He Jin, I'll give\nmy strength only to bringing the people\npeace.
+A9:02176244	All of you have done well!\nRest your battle-weary bodies and let us\ncelebrate our victory!
+A9:02176284	You've achieved the goal of\n"Strike Down Dong Zhuo"!
+A9:021762ac	We've slain the traitor Dong Zhuo! All who\nsuffered under his tyranny are praising\nLord Cao Cao.
+A9:021762fc	Well done, Lord Cao Cao. I'm awed by your\npower. From now on, we'll follow you.
+A9:02176348	No one can threaten Cao Cao\nany longer!
+A9:02176374	In place of the fallen House of Han,\nI shall build a new realm!
+A9:021763ac	You've achieved the goal of\n"The Little Conqueror"!
+A9:021763d4	Lord Sun Ce! Our land has grown by leaps\nand we have the mightiest army.
+A9:02176410	There's surely none in this land to rival\nLord Sun Ce's valor.
+A9:02176440	The real fight is only beginning!\nWe'll unite the whole land and build\nthe glory of Sun and Wu!
+A9:0217648c	You've achieved the goal of\n"Battle of Guandu"!
+A9:021764b4	We've won the war against Cao Cao's army!\nThe realm is within reach!
+A9:021764e8	To build so mighty a state is surely all\nthanks to Lord Yuan Shao's\nvirtue.
+A9:02176530	The Emperor, abused by Cao Cao, can rest\neasy now. Come, prepare a feast!
+A9:0217657c	You've achieved the goal of\n"The Three Realms Plan"!
+A9:021765a4	With this, the three-way split is achieved.
+A9:021765c4	The people of Shu all welcome\nLord Liu Bei.
+A9:021765e8	Though for a great cause, I did Lord Liu\nZhang a wrong...
+A9:02176618	But this too is to restore the Han!\nEveryone, keep lending me your strength!
+A9:0217665c	You've achieved the goal of\n"The Nanman King's Advance"!
+A9:02176688	All the major cities of the land are now\nunder our rule.
+A9:021766b8	The treasury overflows with riches from\nevery region.
+A9:021766e0	Everything goes my way!\nI'm king of the continent!\nGahahaha!
+A9:02176718	You've achieved the goal of\n"Jiang Wei Marches North"!
+A9:02176740	Our army holds Wei's major cities.\nWei is all but destroyed.
+A9:02176778	To achieve so quickly what no one else\ncould... I'm awed by Lord Jiang Wei's\nwisdom.
+A9:021767d4	At last I've repaid my debt to the\nChancellor! Please keep guiding me!

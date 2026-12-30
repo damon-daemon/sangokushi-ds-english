@@ -1,0 +1,266 @@
+A9:021140f4	Intelligence +%d 
+A9:02114100	Politics +%d
+A9:02114108	War +%d
+A9:02114110	Mobility +%d
+A9:02114128	Heals illness and wounds
+A9:0211414c	Politics +%2d
+A9:02114158	War +%d Bravery =%d
+A9:02114174	War +%d Luck +%d
+A9:02114184	Land +%d Naval +%d
+A9:021141a0	War +%d Bravery +%d
+A9:021141b0	Charm +%d Luck =%d
+A9:021141c0	Calm +%d
+A9:021141d8	Mobility +%d Sure retreat
+A9:021141ec	War +%d Calm =%d
+A9:021141fc	Intelligence +%d War +%d
+A9:0211420c	Lifespan =rank %d Ambition -%d
+A9:02114224	Naval +%d Luck +%d
+A9:02114248	Charm +%d
+A9:02114250	Charm +%d Lifespan +%d rank
+A9:02114278	Politics +%d Calm +%d
+A9:02114288	Ambition -%d Duty +%d
+A9:02114298	War +%d Naval +%d
+A9:021142b0	Land +%d Sure retreat
+A9:021142c4	Lifespan +%d rank
+A9:021142d4	Calm +%d Duty +%d
+A9:0211430c	Ambition -%d
+A9:02114324	Intelligence +%d
+A9:0211432c	Duty +%d Politics +%d
+A9:0211436c	Charm +%d Ambition -%d
+A9:021143a4	Politics +%d Luck +%d
+A9:021143b4	Intelligence +%d Ambition =%d
+A9:021143c4	Duty +%d
+A9:021143cc	Bravery +%d
+A9:0211442c	Land +%d
+A9:02114434	Lifespan =rank %d
+A9:02114450	When used in battle...
+A9:02114468	How many troops for %s? 
+A9:0217a054	Saving Gallery data.
+A9:02127728	Gather 8 officers\nwith War 100+
+A9:021274c8	Hold 50 horses\nin Beiping
+A9:02127748	Gather 5 officers\nwith War 100+
+A9:021276c8	Gather 5 officers\nwith Int 90+
+A9:021274e0	Hold 50 horses\nin Nanpi
+A9:02127468	Gather 5 brave\nofficers
+A9:021274b0	Gather 5 calm\nofficers
+A9:021275f0	Get 8 Specialty\nItems
+A9:0212760c	Get Red Hare and\nZhuahuang
+A9:021273bc	Win Lu Bu's devotion
+A9:021275b8	Cut public support in\nHongnong to 10 or less
+A9:02127708	Hold the Imperial Seal,\ngather 6 named Liu
+A9:021273d0	Gather 20 generals
+A9:021277c8	Make Tianshui's governor\nWang Shuang, loyalty 100
+A9:021274f8	Hold 50 horses\nin Xiliang
+A9:02127628	Gather 3 officers\nwith Charm 80+
+A9:02127388	Gather 3 named Chen
+A9:0212740c	Gather 5 named Xiahou
+A9:02127420	Hold 10,000 gold\nin Qiao
+A9:02127510	Gather 5 very\nambitious officers
+A9:021276a8	Gather 5 officers\nwith Politics 80+
+A9:021273a8	Gather 20 strategists
+A9:021273f8	Gather 2 named Zhuge
+A9:0212759c	Hold 100,000 food\nin Jiangxia
+A9:02127450	Have a ruler with Charm 50 or less
+A9:02127398	Gather 5 named Sun
+A9:021276e8	Gather 5 officers\nwith loyalty 30 or less
+A9:021275d4	Make Shouchun's governor\na Sima
+A9:02127648	Gather 5 officers\nwith Politics 90+
+A9:02127668	Make Wu's governor\nGan Ning, loyalty 100
+A9:02127768	Make Kuaiji's governor\nHuang Gai, loyalty 100
+A9:02127788	Make Lujiang's governor\nCheng Pu, loyalty 100
+A9:02127498	Recruit a peerless beauty
+A9:021277e8	Make Zitong's governor\nGuan Yu, loyalty 100
+A9:02127688	Gather 8 officers\nwith Int 95+
+A9:0212752c	Gather 5 officers\nstrong in Duty
+A9:02127480	Gather 3 timid\nofficers
+A9:021277a8	Make Yunnan's governor\nMeng Huo, loyalty 100
+A9:02127438	Gather 20 or more\nofficers
+A9:02177c68	Art of War
+A9:02177ef8	Intelligence +10\nPolitics +5
+A9:02178c9c	The secrets of war by Sun Wu of Wu.\nCao Cao's annotated copy survives.
+A9:02177acc	Mengde's Book
+A9:02177da4	Intelligence +8\nPolitics +5
+A9:021786d4	Cao Cao's own treatise on war.\nZhang Song mocked it, so he burned it.
+A9:02177c58	Book of Escape
+A9:02177dcc	Intelligence +6\nPolitics +5
+A9:02178864	Sage book Zuo Ci took from a cliff on\nMt. Emei: Heaven, Earth and Man.
+A9:02177c98	Taiping Yaoshu
+A9:02177de0	Intelligence +5\nPolitics +5
+A9:021788a8	A heavenly book an old immortal gave\nZhang Jiao. Tells how to raise storms.
+A9:02177a3c	Qinggang Sword
+A9:02177bbc	War +10
+A9:02178b20	Twin of the Yitian. It's said to cut\niron like mud. Zhao Yun won it at\nChangban.
+A9:02177ae4	Yitian Sword
+A9:02177af0	War +8
+A9:021787dc	Cao Cao's sword, twin of the Qinggang.\nYitian means "piercing the heavens."
+A9:02177afc	Seven Star
+A9:02177a0c	War +7
+A9:02178ce8	A jeweled blade Cao Cao borrowed from\nWang Yun to assassinate Dong Zhuo.
+A9:02177c10	Green Dragon
+A9:02178b6c	Guan Yu's beloved glaive, forged when\nthe uprising began. It weighs 82 jin.
+A9:0217793c	Red Hare
+A9:02177f34	Mobility +2\nSure retreat
+A9:021788ec	A tall horse, red as flame all over.\nSaid to run 400 km in a day.
+A9:021775cc	Dilu
+A9:02178654	Dilu is a kind of horse marking, said\nto bring its rider bad luck.
+A9:02177b20	Zhuahuang
+A9:021784e4	Cao Cao's favorite horse. He rode it\nat the Xutian hunt, where he had\ninvited Emperor Xian.
+A9:02177914	Qing Nang Shu
+A9:02178930	Hua Tuo's own book of medicine. Named\nfor the blue bag that held it.
+A9:0217761c	Imperial Seal
+A9:0217806c	Charm =100\nPolitics +15
+A9:02178474	A seal the First Emperor had cut from\nfine Lantian jade. Proof of the throne.
+A9:02177a9c	Serpent Slayer
+A9:02178024	War +30\nBravery =15
+A9:02178a48	Mark of the rightful throne, with the\nSeal. Called the Han founder's sword.
+A9:021776f4	White Horse
+A9:02178f60	A pure white horse. Gongsun Zan formed\nwhite-horse cavalry and was called the\n"White Horse General."
+A9:02177cb8	Twin Swords
+A9:02177f98	War +10\nLuck +5
+A9:02178974	The pair of swords Liu Bei carried,\nforged by a village smith at the start.
+A9:02177984	Feather Fan
+A9:02177fdc	Land +10\nNaval +10
+A9:021781a0	A fan made of pure white feathers,\nbeloved by Zhuge Liang.
+A9:02177904	Ferghana Horse
+A9:02178a90	A fine Central Asian horse, also called\nthe "blood-sweating horse" for how\nit ran.
+A9:02177704	Serpent Spear
+A9:02177e30	War +10\nBravery +5
+A9:02178ad8	Zhang Fei's steel spear, forged when\nthe uprising began. It's 18 chi long.
+A9:021777b4	Bronze Sparrow
+A9:02177ff4	Charm +30\nLuck =15
+A9:02178d80	A bronze statue Cao Cao dug up after\ntaking Jizhou. Xun You cited the Shun\nlegend and called it a good omen.
+A9:021776bc	Analects
+A9:0217767c	Confucian classic
+A9:02177ba4	Calm +10
+A9:02178a00	Sayings of Confucius. One of the Four\nBooks, with Mencius and others.
+A9:02177924	Twin Halberds
+A9:02177d2c	War +5\nBravery +2
+A9:02178598	Dian Wei's halberds, 80 jin each. Hu\nChe'er stole them in the Zhang Xiu war.
+A9:0217760c	Jueying
+A9:02177e44	Mobility +1\nSure retreat
+A9:02179000	Cao Cao's Persian horse. Its name means\nit ran so fast it left no shadow.
+A9:02177a48	Sky Piercer
+A9:0217800c	War +30\nCalm =15
+A9:02178614	A halberd with a crescent side blade,\nbeloved by Lu Bu.
+A9:021778ac	Mountains & Seas
+A9:02177d40	Intelligence +5\nWar +5
+A9:02178e70	A mysterious book on land and water,\nand the strange gods, demons and\nbeasts of mountain and sea.
+A9:02177724	Nine Bestowments
+A9:021780a0	Lifespan =rank 5\nAmbition -10
+A9:02178324	Treasure: nine gifts an emperor grants\nonly for great service.
+A9:02177a60	Li Guang's Bow
+A9:02177e94	Naval +10\nLuck +5
+A9:02178754	The bow of Li Guang, a tragic Han hero\nwho fought the Xiongnu. It pierced rock.
+A9:021778d4	Meteor Hammer
+A9:02177a6c	War +5
+A9:02178c04	A thrown weapon: a rope with an iron\nhammer at each end. Wang Shuang's.
+A9:021778dc	Liang Horse
+A9:02178224	A fine horse of Liangzhou, a land\nfamed for its steeds.
+A9:021778e4	Buddhist Sutra
+A9:02177aa8	Charm +5
+A9:02178178	Scripture teaching the Buddha's way,\nbrought from India.
+A9:02177ab4	Jade Dragon Disc
+A9:02178054	Charm +5\nLifespan +1 rank
+A9:021780f4	A white jade disc carved with 2 dragons
+A9:02177644	Great Axe
+A9:02177d68	War +5\nBravery +1
+A9:02178154	A huge-hafted axe. Xu Huang's favorite.
+A9:021778fc	Han Feizi
+A9:02177ed0	Politics +10\nCalm +5
+A9:02178c50	Writings of Han Fei, a Warring States\nthinker: 20 volumes, 55 chapters.
+A9:0217758c	Topaz
+A9:0217835c	A yellow gem with a crystal luster,\noften brought from the West.
+A9:02177974	Trident Blade
+A9:02177db8	War +8\nNaval +8
+A9:02178284	Ji Ling's great glaive, 50 jin in\nweight, with a three-pronged tip.
+A9:0217772c	Guanzi
+A9:02177c04	Politics +20
+A9:02178798	Sayings of Guan Zhong, minister of Qi.\nFed and clothed, people learn manners.
+A9:02177964	Wheeled Chair
+A9:02177f20	Land +10\nSure retreat
+A9:02178254	A wooden chair on wheels. Zhuge Liang's\nfavorite ride.
+A9:02177b08	Silk Scent Bag
+A9:02177d08	Lifespan +1 rank
+A9:021782b8	A costly scent bag embroidered with\nbats and other designs.
+A9:021775ec	Shiji
+A9:021775ac	History book
+A9:02177e1c	Calm +5\nDuty +5
+A9:02178bb8	A history by Sima Qian of Former Han,\nfrom legendary times down to the\nreign of Emperor Wu.
+A9:02177954	Lu's Mirror
+A9:02178134	Bronze mirror of nobles and holy beasts
+A9:02177734	Ruby
+A9:021784ac	A red gem known for its many shades,\noften brought from the West.
+A9:021778cc	Gu Ding Blade
+A9:0217803c	War +10\nBravery +10
+A9:021785d4	Sun Jian's favorite sword. He led with\nit in hand against Dong Zhuo.
+A9:021779dc	Beast Inkstone
+A9:021779f4	Ambition -2
+A9:021782ec	A gilded bronze inkstone, set all over\nwith gems.
+A9:02177b98	Youji's Bow
+A9:02177d18	Naval +8\nLuck +5
+A9:02178520	Bow of Yang Youji of Chu, the archer\nbehind "a hundred shots, a hundred hits"
+A9:0217789c	Methods of Sima
+A9:02177a30	Intelligence +8
+A9:02178694	A war manual in five parts, said to be\ncompiled by Sima Rangju, a great\ngeneral of Qi.
+A9:02177684	Three Strategies
+A9:02177e58	Duty +5\nPolitics +30
+A9:02179104	War manual said to be Taigong Wang's.\nHuang Shigong gave it to Zhang Liang.\nThree parts: upper, middle, lower.
+A9:021775bc	Iron Chain
+A9:02177e80	War +5\nNaval +20
+A9:02178114	A chain with iron balls. Gan Ning's.
+A9:021777f4	Iron Whip
+A9:02177ea8	War +8\nNaval +10
+A9:02178084	A long, rod-shaped weapon of iron
+A9:02177a90	Iron Snake Spear
+A9:02177ebc	Naval +30\nLuck +1
+A9:021789b8	Cheng Pu's spear, with a snaking blade.\nHe used it when fighting Cai Mao.
+A9:021778ec	Gold Earrings
+A9:02177d7c	Charm +5\nAmbition -5
+A9:02178f10	Gilded earrings from the West, prized\nas jewelry by noble ladies.
+A9:02177ac0	He's Jade Disc
+A9:021780bc	Charm +10\nLifespan +1 rank
+A9:021781cc	The legendary disc behind the Chinese\nword for "perfect."
+A9:021777c4	Sapphire
+A9:02178714	A clear, lovely blue gem, a kind of\ncorundum, often brought from the West.
+A9:0217759c	Abacus
+A9:02177e08	Politics +5\nLuck +1
+A9:02178394	An ancient counting tool. Legend even\nsays Guan Yu invented it.
+A9:021776fc	Six Teachings
+A9:02177f70	Intelligence +30\nAmbition =0
+A9:021790ac	War manual said to be Taigong Wang's.\n"Tiger scroll," meaning secret book,\ncomes from its Tiger Teaching.
+A9:021777ec	Ox Lamp
+A9:021779c4	Duty +5
+A9:021780d8	A bronze candlestand shaped like an ox
+A9:02177614	Sleeve Arrows
+A9:02177a24	Bravery +5
+A9:02178820	A spring-loaded tube that shoots short\narrows, hidden in one's sleeve.
+A9:0217776c	Jasper
+A9:02177e6c	Ambition -5\nDuty +10
+A9:02178ec0	A gem patterned red, green or brown,\noften striped or spotted. Much used\nfor curved beads.
+A9:021777bc	Flying Knives
+A9:02177d54	War +1\nBravery +5
+A9:02178404	Small throwing knives, a favorite of\nLady Zhurong, wife of Meng Huo.
+A9:0217773c	Wu Hook
+A9:02177d90	War +1\nNaval +5
+A9:02179054	A broad, curved single-edged sword,\nnamed for Wu, where many were made in\nthe Spring and Autumn era.
+A9:02177bf8	Zuo Zhuan
+A9:02177df4	Ambition -5\nDuty +5
+A9:0217843c	A history: Zuo Qiuming, a disciple of\nConfucius, explains the Annals.
+A9:02177944	Hundred Forge
+A9:02177c28	War +30
+A9:02178fb0	Five straight blades Cao Cao spent\nthree years having made: the Five\nTreasure Swords.
+A9:021779d0	Sun Bin's War
+A9:02177bb0	Intelligence +30
+A9:02178e20	A war manual by Sun Bin of Qi in the\nWarring States, known as a descendant\nof Sun Wu.
+A9:02177664	Laozi
+A9:021781f8	Taoist scripture, said to be the work\nof Laozi, founder of Taoism.
+A9:021775c4	Divine Blade
+A9:02177c1c	Land +30
+A9:02178d34	A keen straight sword Pu Yuan made at\nZhuge Liang's order, called the\nsharpest of its day.
+A9:02177b44	Taixuan Charm
+A9:02177ce8	Lifespan =rank 5
+A9:02178dd0	A Taoist charm. Laozi is said to have\ngiven it to his servant Xu Jia to make\nhim deathless.
+A9:02177be0	Cold Damage
+A9:0217855c	Medical text on treating fevers, a holy\nbook of Chinese medicine. 10 volumes.
+A9:02177bc8	Five Beasts' Soul
+A9:021783cc	Wine with the souls of the Dragon, Bird,\nTiger, Tortoise and Yellow Dragon.

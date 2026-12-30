@@ -1,0 +1,219 @@
+# officers by year of birth (made from tl/names)
+0208f6d2	- The Officers of Sangokushi DS -
+020903c8	132-144
+020903dc	Chen Gui  Tao Qian  Wang Yun  Liu Yan  Cai Yong
+020903fa	Huangfu Song  Dong Zhuo  Cheng Yu  Yang Biao  Liu Biao
+0209041a	Zhang Ji
+02090420	145
+0209042a	Yuan Shao  Cao Bao  Chen Zhen  Liu Du
+02090442	146
+0209044c	Guo Si  Wu Yi  Chunyu Qiong
+02090460	147
+0209046a	Jia Xu  Xu Rong  Zou Jing
+0209047c	148
+02090486	Huang Zhong  Li Jue
+02090492	149
+0209049c	Han Fu  Zhu Jun  Dong Min
+020904ae	150
+020904b8	Qiao Mao  Jin Xuan  Yan Yan  Yan Baihu  Huang Gai
+020904d8	Xin Pi  Chen Jiao  Chen Deng  Li Ru
+020904f0	151
+020904fa	Han Xuan  Kong Zhou  Zhong Yao  Cheng Pu  Liu Yao
+02090518	Wang Lang  Xu You  Yan Yu  Huang Zu  Bao Zhong
+02090536	Han Hao  Huang Wan  Gongsun Zan  Kong Rong  Fan Chou
+02090556	Pang Ji
+0209055c	153
+02090566	Bao Xin
+0209056c	154
+02090576	Yuan Shu  Guo Tu  Han Song  Geng Wu  Song Zhong
+02090594	Zhang Ying, Zhang Xiu, Chen Gong, Dong Cheng, Yang Ang
+020905b2	155
+020905bc	Yin Mo  Kuai Liang  Hua Xiong  Han Yin  Yan Liang
+020905da	Qu Yi  Ji Ling  Cai Mao  Zhu Zhi  Xin Ping
+020905f8	Xun Shuang  Cao Cao  Zu Mao  Sun Jing  Zhang Miao
+02090616	Lu Bu  Li Feng
+02090622	156
+0209062c	Hao Meng  Huan Jie  Han Dang  Qiao Rui  Wei Xu
+0209064a	Wu Qiong  Shen Pei  Ju Shou  Sun Jian  Zhao Yun
+02090668	Zhang Xun  Zhang Zhao  Zhao Fan  Ma Teng  Fu Xun
+02090686	Liu Dai  Li Su
+02090692	157
+0209069c	Kuai Yue  Hua Xin  Xiahou Dun  Xun You  Song Xian
+020906bc	Zhang Yi  Li Gui  Li Tong
+020906ce	158
+020906d8	Wang Kang  Xiahou Yuan  Gong Zhi  Niu Fu  Gao Shun
+020906f8	Hou Cheng  Hu Zhen  Xiang Lang  Zhang Yi  Chen Sheng
+02090716	Dong He  Wu Anguo  Yang Feng  Liu Zhang
+02090730	159
+0209073a	Yu Jin  Wang Kai  Han Xian  Kan Ze  Yue Jin
+02090758	Gao Lan  Zhou Xin  Jiang Yiqu  Jiao Chu  Ma Yan
+02090778	Lu Qian
+0209077e	160
+02090788	Gan Mi  Jia Hua  Gongsun Yue  Hu Cai  Hu Chi'er
+020907aa	Cai Xun  Shen Rong  Xun Chen  Zhao Cen  Chen Lin
+020907c8	Dian Wei  Tian Feng  Lei Bo  Liu Ye  Liang Gang
+020907e6	Lu Gong  Li Hui  Li Yue
+020907f8	161
+02090802	Yan Xiang  Wang Kuang  Zhang Lu  Chen Heng  Chen Lan
+02090820	Wen Chou  Mao Jie  Liu Bei  Lu Chang  Li Dian
+0209083e	162
+02090848	Yi Ji  Guan Yu  Huang Quan  Gongsun Du  Zuo Ling
+02090868	Fan Neng  Lu Kuang  Leng Bao
+0209087a	163
+02090884	Yuan Yin  Yan Pu  Yue Jiu  Yan Gang  Zhou Tai
+020908a2	Xun Yu  Zhang Yun  Zhang Kai
+020908b4	164
+020908be	Yu Fan  Che Zhou  Xue Zong  Dong Yun  Du Xi
+020908dc	Fu Gan  Liu Bao  Lu Kai  Lu Xiang  Lu Fan
+020908fa	Li Kan
+02090900	165
+0209090a	Yuan Tan  Xu Si  Xu Shang  Sun Qian  Zhang Wei
+02090928	Chen Ji  Chen Wu  Mi Zhu  Liu Xian  Ling Cao
+02090946	Li Yi
+0209094c	166
+02090956	Yuan Xi  Taishi Ci  Dong Xi  Fu Shiren  Liu Yan
+02090978	Lu Jian
+0209097e	167
+02090988	Wang Zhong  Xiahou En  Shamoke  Zhang He  Zhao Lei
+020909aa	Chen Ying  Pan Jun  Pan Feng  Fei Guan  Yang Huai
+020909c8	Yang Song  Yang Fu  Lu Yi
+020909da	168
+020909e4	Huo Jun  Xu Chang  Jiang Qin  Song Qian  Cao Ren
+02090a02	Zhang Nan  Zhang Fei  Zheng Du  Dong Huang  Fei Yi
+02090a20	Fu Tong  Liu Xian
+02090a2c	169
+02090a36	Wang Wei  Wang Xiu  Wang Fu  Guan Chun  Xu Jing
+02090a54	Xing Daorong  Yan Jun  Wu Jing  Zhou Cang  Cao Hong
+02090a74	Zhang Ren  Cheng Bing  Deng Xi  Dong Heng  Ma Han
+02090a92	Fei Shi  Yong Kai  Liu Pan  Liang Kuan
+02090aaa	170
+02090ab4	Yuan Shang  Guo Jia  Xu Chu  Gao Gan  Gao Pei
+02090ad2	Wu Lan  Zhu Ran  Xu Huang  Cao Chun  Zhuo Ying
+02090af0	Tan Xiong, Zhao Qu, Zhang Song, Zhang Zhu, Zhang Yang
+02090b0e	Deng Zhi  Mi Fang  Bao Long  Man Chong  Yang Bai
+02090b2c	Yang Ling  Liu Ba  Lu Ji  Li Bie
+02090b44	171
+02090b4e	Wang Fang  Wu Ban  Zhu Guang  Cheng Lian  Xue Lan
+02090b6c	Cao Xing  Zong Bao  Zang Ba  Zhang Yan  Zhang Liao
+02090b8a	Pan Zhang  Ma Zhong  Li Yan  Li Xian  Li Feng
+02090ba8	Li Meng
+02090bae	172
+02090bb8	Yin Feng  Hao Zhao  Han Sui  Niu Jin  Zhu Ling
+02090bd6	Jiang Wan  Su Fei  Zhang Hong  Zhao Ang  Meng Da
+02090bf4	Yang Ren  Lu Su
+02090c00	173
+02090c0a	Wang Lei  Jiang Xu  Gao Ding  Shang Ju  Xu Shu
+02090c28	Cheng Yin  Deng Xian  Lei Tong  Liu Jun
+02090c40	174
+02090c4a	Wang Chang  Cui Yong  Shang Hong  Zhuge Jin  Song Guo
+02090c6a	Chen Jiu  Deng Long  Fan Jiang  Wen Pin  Pang Xi
+02090c88	Yang Qi  Yang Qiu  Yang Mi  Liu Gui
+02090ca0	175
+02090caa	Wang Ze  Gan Ning  Wei Yan  Hou Xuan  Ze Rong
+02090cc8	Zhou Yu  Ren Jun  Cheng Yi  Xue Li  Cao Ang
+02090ce6	Sun Ce  King Duosi  Zhang Ni  Zhang Xian  Zhang Da
+02090d06	Dong Zhao  Ma Wan  Yang Xiu  Liao Hua
+02090d1e	176
+02090d28	Yin Li  Wang Gou  Hu Che'er  Wu Xi  Wu Dun
+02090d48	Zhou Fang  Xiang Chong  Shi Huan  Shi Ji  Cao Anmin
+02090d68	Sun Guan  Ma Chao  Fa Zheng  Yang Chou  Diaochan
+02090d86	177
+02090d90	Wang Can  Wang Zifu  Jia Kui  Guo Huai  Xiahou Mao
+02090db2	Jian Yong  Jinhuan Jie  Gu Yong  Wu Zilan  Wu Shuo
+02090dd4	Xu Sheng  Zhang Cheng  Ma Dai  Fu Ying  Pang Rou
+02090df2	Liang Xing
+02090df8	178
+02090e02	Xie Jing  Zhang Heng  Ma Xiu  Pang Tong  Lu Meng
+02090e20	Lu Zhao
+02090e26	179
+02090e30	Wang Zhi  Han Juzi  Han Fu  Han Meng  Xu Gong
+02090e50	Kong Xiu  Hu Ban  Cai Yang  Zhu Zan  Jiang Qi
+02090e6e	Sima Yi  Qin Qi  Xin Ming  Zhao Rui  Bian Xi
+02090e8e	Pang De  Meng Tan  Yang Hong  Liu Xun  Liu Pi
+02090eac	Lu Weihuang
+02090eb4	180
+02090ebe	Wang Shuang  Guo Youzhi  Cai He  Sun Li  Zhang Xiu
+02090ede	Dian Man  Ma Tie  Bu Zhi  Liu Qi
+02090ef6	181
+02090f00	Zhuge Liang  Su You  Ding Feng
+02090f14	182
+02090f1e	Yin Kai,Wang Ping,Guan Ping,Gongsun Gong,Gongsun Kang
+02090f40	Cai Zhong  Ju Hu  Sun Kuang  Sun Quan  Li Fu
+02090f5e	183
+02090f68	Quan Cong  Sun Yu  Sun Lang  Chen Shi  Yang Yi
+02090f86	Lu Xun
+02090f8c	184
+02090f96	Zhu Huan  Sun Shao  Sun Yi  Tian Chou  Liao Li
+02090fb4	185
+02090fbe	Guo Yi  Xiahou Ba  Cao Zhen  Zhao Tong  Dong Tuna
+02090fe0	Liu Cong  Ling Tong
+02090fec	186
+02090ff6	Xiahou Lan  Sima Lang  Sun Huan  Luo Tong
+02091012	187
+0209101c	Yan Ming  Xiahou De  Cao Pi  Zhao Guang  Chen Qun
+0209103c	Ma Liang  Meng Huo
+02091048	188
+02091052	Ahuinan  Xiahou Shang  Zhu Bao  Shen Dan  Zhang Bao
+02091074	189
+0209107e	Xiahou Wei  Guan Xing
+0209108c	190
+02091096	Zhong Jin  Xun Yun  Cao Xiu  Cao Zhang  Ma Su
+020910b4	Meng You  Liu Xun  Liu Feng
+020910c6	191
+020910d0	He Qia  Zhou Shan  Shen Yi  Zhang Wen
+020910e8	192
+020910f2	Guan Suo  Geng Ji  Cao Zhi
+02091104	193
+0209110e	Xue Ti
+02091114	195
+0209111e	Wang Ji  Xiahou Hui  Cao Xiong  Zhang Hu
+02091138	196
+02091142	Bei Yan
+02091148	197
+02091152	Wei Kang  Jia Fan  Wu Zhi  Yang Zuo  Liu Fu
+02091170	Lun Zhi
+02091176	198
+02091180	Xiahou Cun
+02091188	200
+02091192	Xiahou He  Wen Qin
+020911a0	201
+020911aa	Cheng Wu
+020911b0	202
+020911ba	Guanqiu Jian  Jiang Wei
+020911c8	203
+020911d2	Zhuge Ke
+020911da	205
+020911e4	Gongsun Yuan  Cao Rui  Deng Ai
+020911f8	206
+02091202	Yin Shang  Ma Zun
+0209120e	207
+02091218	Yue Chen  Sun Deng  Liu Shan
+0209122a	208
+02091234	Sima Shi
+0209123c	209
+02091246	Qin Liang
+0209124c	210
+02091256	Zhuge Dan  Chen Tai
+02091264	211
+0209126e	Sima Zhao
+02091276	213
+02091280	Qin Lang
+02091286	215
+02091290	Cao Shuang
+02091296	216
+020912a0	Liu Yong
+020912a6	217
+020912b0	Liu Li
+020912b6	219
+020912c0	Cao Yu  Cao Xi  Cao Xun  Cao Yan
+020912d8	221
+020912e2	Yang Hu
+020912e8	223
+020912f2	Sun He
+020912f8	225
+02091302	Gongsun Xiu  Zhong Hui
+02091310	227-243
+02091324	Liu Chen  Cao Fang  Xiahou Xuan  Cao Mao  Sun Xiu
+02091344	Lu Kang  Sima Yan  Sun Hao  Sun Yi  Tian Zhang
+02091364	Tian Xu  Cao Huan  Shen Ying  Cen Hun  Xue Ying
+02091382	Sun Ji  Sun Xiu  Sun Liang

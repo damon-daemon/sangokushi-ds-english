@@ -1,0 +1,691 @@
+A9:020f7bcc	Resuming the battle at %s\eB%d
+A9:020f7c20	%s, %s
+A9:020f7da8	This makes a 0-player game.\n
+A9:020f7dc0	Start Link Founding?\n
+A9:020f7df0	Choose the ruler for player %w.
+A9:020f7f30	The game has %s!
+A9:020f7fd8	Check on which ruler?
+A9:02114494	Change whom? \eC4Troops left: %ld\n
+A9:021144bc	%lu men return to civilian life.\n
+A9:021144d4	With %s: 
+A9:021144e4	Who%s?
+A9:021144f4	Choose a governor for %s.
+A9:02114508	The current command will be\ncanceled. 
+A9:02114648	No one to negotiate with.
+A9:0211469c	No information on this city.\nSend a spy?\n
+A9:021146d0	%s?
+A9:0211471c	Already obtained.
+A9:02114734	First, meet the conditions.
+A9:0211476c	Try searching.
+A9:02114894	From %s,\n%s has returned.
+A9:021148b0	%s
+A9:021148b8	 was apparently\n%s's sleeper agent.
+A9:021148f0	I wished to stay at your\nside longer, my lord.
+A9:02114ab8	No name has been entered.
+A9:02114adc	All set. 
+A9:02114afc	No reading has been entered.
+A9:02114b24	Go back to name entry?
+A9:02114b48	Born in which month?
+A9:02114b5c	mo
+A9:02114b60	Born on which day?
+A9:02114b74	day
+A9:02114b78	How old?
+A9:02114b90	Left:%3d
+A9:02114bb0	Is this OK?
+A9:02114bc8	Reset to default?
+A9:02114be0	Yes
+A9:02114be8	No
+A9:0211a148	Officers' %s%s\n
+A9:0211a154	The people's %s%s
+A9:0211a15c	Troop morale%s
+A9:0211a1b4	From %s: 
+A9:0211a1bc	To %s, 
+A9:0211a1c4	%s\nis calling for reinforcements.
+A9:0211a1e4	Send reinforcements\nfrom %s?\n
+A9:0211a204	Reinforcements from %s\nhave marched, it seems.
+A9:0211a224	 has sent reinforcements\nour way.
+A9:0211a248	Sadly, 
+A9:0211a254	 sends no\nreinforcements.
+A9:0211a2a4	Cancel the request for aid?
+A9:0211a2bc	Marching as a joint army.
+A9:0211a2d8	Can't request aid for that city.
+A9:0211a300	our own
+A9:0211a304	No officer to send as envoy.
+A9:0211a324	other
+A9:0211a328	No more requests to 
+A9:0211a334	 realms\ncan be made.
+A9:0211a354	 as envoy to 
+A9:0211a364	~
+A9:0211a36c	Cancel the call to aid %s. 
+A9:0211a388	%s's army has\n%lu troops.\n
+A9:0211a3a0	Request reinforcements?
+A9:0211a3d0	With just the commander:\n
+A9:0211a3e0	March from where
+A9:0211a3f4	No ships.
+A9:0211a404	%s is delegated.\n
+A9:0211a418	%s\ndid not march.
+A9:0211a430	%s has\nbroken our alliance.
+A9:0211a450	We can't trust them anymore.
+A9:0211a468	take
+A9:0211a480	Which ship?
+A9:0211a4c4	No ships left.
+A9:0211a4d8	Which unit type for %s?
+A9:0211a530	Can't become that unit type.
+A9:0211a550	%s is busy with\n%s%s. 
+A9:0211a570	Who will be commander?
+A9:0211a590	Per man: 
+A9:0211a59c	How much gold to %s? 
+A9:0211a5c0	How much food to %s? 
+A9:0211a5e4	How many crossbows to %s? 
+A9:0211a604	How many heavy crossbows to %s? 
+A9:0211a624	How many horses to %s? 
+A9:0211a644	How many battleships to %s? 
+A9:0211a664	How many assault ships to %s? 
+A9:0211a684	How many fast boats to %s? 
+A9:0211a6a4	How many soldiers to %s? 
+A9:0211a6c4	Enter the duration.
+A9:0211a6e4	No items.
+A9:0211a6fc	Which item to %s?
+A9:0211a718	This item can't be used.
+A9:0211a738	With %s:\n
+A9:0211a740	 month(s)
+A9:0211a750	 from now I can\nreport, I think.
+A9:0211a768	%s seems to have\nabandoned the field.
+A9:0211a784	Go by which route
+A9:0211a798	No officer can march.
+A9:0211a820	Send the army. 
+A9:0211a830	Cancel the dispatch?
+A9:0211d23c	No kanji to choose.
+A9:0211ee1c	 was sent.
+A9:0211ee30	 was received.
+A9:0211ef70	Wait in this realm?
+A9:0211ef88	%s %s%s
+A9:0211ef94	Can't raise your banner here.
+A9:0211efb0	Raise your banner in this city?
+A9:0211efcc	View whom?
+A9:0211f054	\nAttacked by %s!
+A9:0211f068	Yellow Turban remnants
+A9:0211f094	We couldn't drive them off.\nWe must turn back.
+A9:0211f0c4	%s used up %s and\nsome soldiers.
+A9:0211f0e0	%s. The enemy fled, leaving\nfunds and food behind.
+A9:0211f108	%s.\nThe enemy surrendered.
+A9:0211f124	%s 
+A9:0211f12c	was captured\nby %s.
+A9:0211f148	Move where
+A9:0211f160	Can't move to a city in a long war.
+A9:0211f1c0	%s's %s seems to be\nin secret talks with someone.
+A9:0211f1e8	Not enough is known of this city.
+A9:0211f23c	%sQuit the game?
+A9:0211f254	Watch how things\nunfold from here?
+A9:0211f274	From now on, the computer\nwill play %s.
+A9:0211f298	Now, the game resumes!
+A9:0211f50c	Who will search?
+A9:0211f524	Search?
+A9:0211f534	%s\n
+A9:0211f53c	has sided with %s.
+A9:0211f558	's officer %s\n
+A9:0211f564	has apparently gone to %s.
+A9:0211f580	 is 
+A9:0211f588	's officer
+A9:0211f590	Our ranks have grown\nstronger still!
+A9:0211f5b0	\nfrom now on, I'm told.
+A9:0211f5cc	Sadly, recruiting failed.
+A9:0211f5e4	not\nwilling to serve us.
+A9:0211f600	 to recruit
+A9:0211f678	Which method?
+A9:0211f6a8	 to do it
+A9:0211f6c8	%s's loyalty is\nnow %d.
+A9:0211f6e4	Each one's loyalty rose.
+A9:0211f700	It had no effect.
+A9:0211f7b4	Give to whom?
+A9:0211f7c8	Give it?
+A9:0211f7d8	Public support is now %d.
+A9:0211f84c	 to handle it
+A9:0211f878	Currently 
+A9:0211f880	at %s: %s
+A9:0211f898	 is under way.\n%s?
+A9:0211f8ac	%s is now %s.
+A9:0211f8c0	Which one
+A9:0211f8cc	 delegation
+A9:0211f8d4	return to direct rule
+A9:0211f8e4	All territories: %s%s.\n
+A9:0211f914	%s became a free officer.
+A9:0211f928	So the words you whispered\nthat night were lies...
+A9:0211f950	Please,\nthink again!
+A9:0211f96c	Kyaaaaaaaaah!\nNooooooo!
+A9:0211f998	You will come to\nregret this.
+A9:0211f9b4	Demote them anyway. 
+A9:0211f9c4	I shall not forget\nthis humiliation!
+A9:0211f9e4	%s's loyalty fell.
+A9:0211fa1c	%s will be governor.\n
+A9:0211fa30	As a civil officer, they\ncan't lead troops. 
+A9:0211fa58	End delegation?
+A9:0211fa6c	%s%s is %s.\nChange it?
+A9:0211fa8c	%s's loyalty rose.
+A9:0211faa4	I'll work all\nthe harder.
+A9:0211fae0	Make %s %s?
+A9:0211faf4	No officer can be appointed.
+A9:0211fb0c	Appoint officers where
+A9:0211fb28	The ruler is here, so no\ngovernor can be named.
+A9:0211fb54	~
+A9:0211fb60	Abilities too low\nfor that post.
+A9:0211fb8c	Dismiss officers where
+A9:0211fba0	 to dismiss
+A9:0211fbac	On a long task, so can't\nbe dismissed.
+A9:0211fbd8	%sDismiss\n%s?
+A9:0211fbf0	Confiscate from where
+A9:0211fc08	 to take from
+A9:0211fc2c	 to confiscate
+A9:02120024	%s did not return.
+A9:02120098	%6s
+A9:02120180	I bring a letter\nfrom my master.
+A9:021201a4	Next, 
+A9:021201ac	Now 
+A9:021201b4	Deputy strategist %s\nhas an opinion.
+A9:021201d4	Will you hear it?
+A9:0211a8a0	We can't offer\nthese terms.
+A9:0211a8c4	Which terms?
+A9:0211a8dc	On these terms: 
+A9:0211a9a0	#%2d: %6s planning
+A9:0211a9b4	Wandering: %6s planning
+A9:0211a9c8	End this month's orders?
+A9:0211a9e4	Diaochan wishes to talk.\nWill you hear her out?
+A9:0211aa0c	I, Diaochan, can't trust 
+A9:0211aa14	.\nNot in the least.
+A9:0211aa2c	So you don't trust me,\nmy lord...
+A9:0211aa54	Our spy has returned\nfrom %s.
+A9:0211ab38	Medicine knows no borders.
+A9:0211ab4c	I've done all I can, but\nit's beyond my skill.
+A9:0211ab78	From %s, %s's\nreport has arrived.
+A9:0211ab94	Instead of an officer,\n%s turned up.
+A9:0211abb8	Obtained the specialty item\n"%s".
+A9:0211ac24	Obtained the CG\n"%s".
+A9:0211ac40	A report from %s\nhas arrived.
+A9:0211ad40	Not found
+A9:0211ad6c	Keep playing?\n
+A9:0211ad88	Give the player which
+A9:0211ada0	From now on, %s is yours to play.
+A9:0211add8	%s's %s\n%s has died.
+A9:0211adf0	%s is now vacant.
+A9:0211ae08	%s has died.
+A9:0211ae1c	In %s,\n%s%s
+A9:0211aee4	The people have rebelled!
+A9:0211af00	Damage from %s is spreading.
+A9:0211af2c	A typhoon %s\n
+A9:0211af38	A flood %s\n
+A9:0211af44	A locust swarm %s
+A9:0211af54	 is suffering an epidemic.
+A9:0211af6c	 is enjoying a rich harvest.
+A9:0211af88	 has a poor harvest.
+A9:0211b060	 needs watching!\nThey may be after you, my lord.
+A9:0211b084	The only true steed is\n
+A9:0211b09c	.
+A9:0211b0a4	 seems to be\nbewitched by the Dipper god.
+A9:0211b0c8	Someone here is ill? This water\nwill cure them in no time.
+A9:0211b0f4	~
+A9:0211b114	Let me give you my\nBook of Escape.
+A9:0211b288	 is\nharboring grudges, I hear.
+A9:0211b2a8	, my lord.
+A9:0211b2c0	In your lands lives\n
+A9:0211b2d0	, you know.
+A9:0211b2e4	 hides the Imperial\nSeal and is plotting something.
+A9:0211b348	's affairs - let me\ntell you in secret.
+A9:0211b3dc	's sword\ncuts armor like mud!
+A9:0211b404	The renowned 
+A9:0211b410	\nbelongs to 
+A9:0211b414	!
+A9:0211b42c	One called %s\n
+A9:0211b43c	has come. %s
+A9:0211b450	%s's %s\nhas left your service.
+A9:0211b470	%s's\n%s has vanished.
+A9:0211b48c	Seems they were someone's\nsleeper agent.
+A9:0211b510	In %s, one named\n%s offers to serve.
+A9:0211b534	Recruit them?
+A9:0211b544	%s's %s\n
+A9:0211b550	has raised a flag against %s!
+A9:0211b568	has rebelled!
+A9:0211b580	%s broke away and\nbecame a ruler.
+A9:0211b5a0	%s became a free officer.
+A9:0211b5b8	%s has come to us for refuge.
+A9:0211b5d4	%s seems to have gone to another.
+A9:0211b600	%s has rebelled.
+A9:0211b614	Something seems to be afoot.
+A9:0211b630	%s's rebellion\nseems to have failed.
+A9:0211bf7c	Lord Sun Ce has come,
+A9:0211bfa4	Yuan Shu lent troops\nand horses.
+A9:0211bfc8	Sadly, we were\nturned down.
+A9:0211bfec	Let me help you win\na hegemon's glory.
+A9:0211c018	If you stay true to honor,\nI'll answer in kind.
+A9:0211c044	Zhang Zhao and Zhang Hong\nhave joined your camp.
+A9:0211c06c	%s has\njoined your camp.
+A9:0211c170	was taken on by\nLiu Bei as strategist
+A9:0211c18c	is visiting the Crouching\nDragon's hut
+A9:0211c1ac	I hear %s %s.
+A9:0211c1bc	An old master has come,
+A9:0211c1e4	The people are glad too.
+A9:0211c1fc	All the officers have\nsworn loyalty.
+A9:0211c220	Troop morale is rising too.
+A9:0211c248	A secret envoy from the\ncourt has arrived.
+A9:0211c270	: strike them down\nand end Our suffering!
+A9:0211c290	Granted %d gold\nas war funds.
+A9:0211c2b0	Emperor Xian at %s sent\n%s a secret envoy.
+A9:0211c3bc	\nWang Yun is at court.
+A9:0211c410	%s's
+A9:0211c418	%s\n%s!
+A9:0211c428	%s's officer %s has left.
+A9:0211c44c	Choose an heir for %s.
+A9:0211c468	%s takes up their will\nand is now ruler.
+A9:0211c490	The renowned %s\nfalls here and now...
+A9:0211c4b4	The %s clan has vanished\nfrom history.
+A9:021224cc	No officer can intercept\ntoward %s.
+A9:021224ec	No ships at %s, so no\nsortie to %s.
+A9:02122514	To %s:\nmarch out to meet them?
+A9:0212252c	%s will become\n%s's territory. 
+A9:02122548	%s has apparently\nmarched out to %s.
+A9:02122578	Send %s from\nanother territory?
+A9:02122594	March from where
+A9:021225c0	Governor of %s, %s,\nrefused to join in.
+A9:021225e4	Send whom?
+A9:021225f8	Send %s?
+A9:02122608	Delegated %s\nattacked %s.
+A9:02122628	%s's army%s%s.
+A9:02122634	%s's army%s%s.
+A9:02122640	 sent\nreinforcements to 
+A9:0212265c	 has come to attack 
+A9:02122670	 has\ninvaded 
+A9:02122690	Troops also marched from\n%s, it seems.
+A9:02122834	Attack where
+A9:02122844	A fight between other realms.
+A9:02122858	A truce is in place.
+A9:02122874	Send reinforcements?
+A9:0212288c	Can't send any more.
+A9:021228c0	Attack?
+A9:021228d4	No general or strategist, so %s\nwill be delegated. Attack?
+A9:02122950	How many hundreds to %s? 
+A9:021229d4	Who will drill?
+A9:021229ec	Drill?
+A9:021229fc	 to reorganize
+A9:02122a08	 to build
+A9:02122a14	It'll cost %d gold\nand %w months. 
+A9:02122a34	I'll report in %w months.
+A9:02122a4c	Can't build any more.
+A9:02122a64	Under construction.
+A9:02122bb4	 army
+# result of a battle between others: NAME[, NAME][ allied] army / has won! | was beaten.  (every branch of 0206e124 gives one line break)
+A9:02122b88	, 
+A9:02122bbc	~
+A9:02122bc0	~
+A9:02122bc4	~
+A9:02122bc8	~
+A9:02122bd0	\n
+A9:02122bd4	\n
+# "'s": the steed of X, grudges in a city, an officer in a city
+A9:0211b098	's 
+A9:0211b284	's 
+A9:0211b2a4	 has one called\n
+A9:0211afa0	\nhas 
+A9:0211b238	~
+A9:0211b36c	's\n
+A9:0211b370	\nis more than 
+A9:0211b3d8	's 
+A9:0211fb50	 as 
+A9:02120744	 feared 
+A9:02122bd8	Joint operation from where
+A9:02122bf0	Cancel the joint operation?
+A9:02122c0c	%s seems to have\ninvaded %s.
+A9:02122c28	No city can send troops.
+A9:02122c44	Send troops as promised?
+A9:02122c60	%s attacked at\nthe same time.
+A9:02122cec	: what to do?
+A9:02122d5c	Lord %s, 
+A9:02122d74	What of your officers\nin the battle?
+A9:02122d94	Can't surrender in a long war.
+A9:02122db4	%sSurrender?
+A9:02122dc8	Give up negotiating?
+A9:02122ddc	Accept these\nterms?
+A9:02122df4	some 
+A9:02122dfc	new 
+A9:02122e04	Offer %sterms?
+A9:02122e48	%s and 
+A9:02122e50	%s seem to have\nformed an alliance.
+A9:02122e74	%s agreed to a truce.
+A9:02122ea0	Supplies from %s\nreached %s.
+A9:021232b4	Obtained the items\n%s was holding.
+A9:021232dc	View item info?
+A9:021232fc	%s was let go and\nis now wandering.
+A9:02123320	%s was let go.
+A9:0212337c	what to do with %s?
+A9:021234d4	Wandering %s,
+A9:021234e4	\n%s was caught.
+A9:021234f8	Which new ruler?
+A9:02123518	Choose followers (0-3).
+A9:02123540	Add followers?
+A9:02123554	No officers are registered\nto be followers.
+A9:02123584	No officers are left\nto be followers.
+A9:021278b0	Transport amount - to: %s
+A9:021278d8	Envoy from %s: 
+A9:021278fc	Choose a city.
+A9:02127930	The city has grown\nto %s size!
+A9:02171214	A fire scheme? How futile...
+A9:02171294	Orthodox S%d 
+A9:021712b4	DS Orig. S%d 
+A9:021712d4	Challenge S%d 
+A9:02171314	Choose where to save.
+A9:02171334	This will overwrite your\nsaved data. Is this OK?
+A9:0217136c	Saving...\nDo not turn off the power.
+A9:02171394	Save complete.
+A9:02171400	Choose data to load.
+A9:02171420	Load this data.\nIs this OK?
+A9:02171448	Load complete.
+A9:02171460	Load failed.
+A9:02171478	Resume the suspended\ngame?
+A9:021714a4	Loading erases the suspend data.\nIs this OK?
+A9:02171778	Challenge flags
+A9:021717e0	Couldn't read data.\n
+A9:02171830	Couldn't write data.\n
+A9:02171880	Couldn't reset the data.\n
+A9:021718d4	New ruler / officer data\n
+A9:021718ec	is damaged.\n
+A9:021718fc	The data was reset.\n
+A9:02171914	Link Founding officer data\n
+A9:02171964	Resetting will erase all your
+A9:02171988	data so far. Is this OK?
+A9:021719ac	Starting the reset.
+A9:021719c0	Resetting...
+A9:021719ec	Reset complete.
+A9:02171a04	Touch or press a button
+A9:02171a20	to turn off the power.
+A9:02171204	Deflect\n
+A9:0217120c	Lone Rider\n
+A9:0217122c	False Order\n
+A9:02171234	Infighting\n
+A9:0217123c	Refute\n
+A9:02171244	Taunt\n
+A9:0217124c	Inspire\n
+A9:02171254	Lure\n
+A9:02114530	Can't negotiate with that ruler.
+A9:021201ec	"A gentleman weighs nine\nthings." Please, don't!
+A9:02120214	Seize the envoy\nanyway?
+A9:02120238	My lord, anything but\nthat!
+A9:02120258	Wh-what are you doing!?
+A9:0212026c	Captured!
+A9:02120280	Sadly, they got\naway.
+A9:0212029c	Then on these terms:
+A9:021202fc	 to negotiate
+A9:02120308	Assign a guard?
+A9:0212031c	 to guard
+A9:0212032c	 is the envoy.
+A9:02120344	Add terms?
+A9:0212036c	Ally with whom?
+A9:021203d4	With %s%s,\ndrop the move on %s?
+A9:02120400	Attack where
+A9:0212040c	No ruler can join you.
+A9:0212042c	Joint operation with whom?
+A9:02120454	No city for a joint\noperation.
+A9:021204b8	Seek a truce with whom?
+A9:021204e0	End which long war
+A9:021204f8	's aid must\nnot go to waste.
+A9:021205d0	Exchange with whom?
+A9:02120630	Ask aid of whom?
+A9:02120648	What aid to ask for?
+A9:02120678	An alliance with that\none is pointless.
+A9:0212069c	Which ruler?
+A9:021206b0	I only hope the generals'\ndistrust doesn't grow.
+A9:021206dc	Broke the alliance\nwith %s.
+A9:02120748	 and\nsurrendered.
+A9:02120764	Demand surrender of whom?
+A9:021209ec	Now I'll not live to\nbear the shame!
+A9:02120a0c	 - to serve you is\nthe highest honor.
+A9:02120c5c	 - we're\nallied with them!
+A9:02120c70	First, let them show us\ntheir good faith.
+A9:02120c9c	There's a limit to how\nmuch you can mock us!
+A9:02120f1c	Let us both forget\nour grudges.
+A9:02120f38	Forgive me for asking\ntoo much.
+A9:02120f58	Seize that one and cut them down!
+A9:02120f78	It seems we've slipped\nin nicely.
+A9:021211c8	Send a spy where
+A9:021211dc	 to send
+A9:02121288	No officers.
+A9:021212a8	View
+A9:02121304	No information on the\ncity yet.
+A9:0212132c	In a long war, only city\ninfo can be viewed.
+A9:02121410	\eC4%s\eC0 for %d mo.
+A9:02121428	On \eC4%s\eC0
+A9:021214a0	%6s army
+A9:021214a8	%s's army
+A9:021215b0	Is this OK?
+A9:021215c4	This should raise\nthe harvest.
+A9:021215e0	We can expect a rich\ncrop come autumn.
+A9:02121604	This should ease the\nflood worries.
+A9:02121640	Whom to order?
+A9:02121654	use
+A9:02121784	Recalled %s.
+A9:021217a4	No officer can withdraw.
+A9:021217c0	At %s's %s:\n
+A9:021217cc	%s is gone.
+A9:021217e4	No officer can go undercover.
+A9:02121800	No city to infiltrate.
+A9:0212181c	Infiltrate where
+A9:0212182c	 to infiltrate
+A9:02121838	I have no wish to go\nto such a place.
+A9:0212185c	Send %s into %s as a\nsleeper. Is this OK?
+A9:02121898	Do what?
+A9:021218ac	 will defect\nto us, they say.
+A9:021218c8	We were refused.
+A9:021218e0	No officer to use a scheme on.
+A9:021218fc	 to send
+A9:02121908	Send them?
+A9:0212194c	 to lure
+A9:02121954	Success. 
+A9:02121964	 is\nnow riddled with suspicion.
+A9:02121980	They saw through it.
+A9:02121a64	, 
+A9:02121a6c	.
+A9:02121a74	Send whom to %s?
+A9:02121ab0	Set them against whom
+A9:02121ac0	That's your own city.
+A9:02121ad0	Success. 
+A9:02121adc	 will\nrebel, no doubt.
+A9:02121b04	 will\nsurely rise in revolt.
+A9:02121b2c	Forgive me.\nIt was a complete failure.
+A9:02121d14	Gold: %u\nFood: %lu now.
+A9:02121d30	sell
+A9:02121d38	buy
+A9:02121d4c	Can't buy any more.
+A9:02121d70	%s: %d left\n%s
+A9:02121d80	%s count is\nnow %d.
+A9:02121da4	%s: %d more horses\n%s
+A9:02121e04	There's no merchant here.
+A9:02121e20	 to trade
+A9:02121e64	%sWander the land?
+A9:02121e7c	Take your officers\nalong?
+A9:02121e9c	%s set out wandering.
+A9:02121eb4	 to search
+A9:02121ec0	Have them search?
+A9:02121ed4	All the officers are\nwell again.
+A9:02121ef4	Let me give you this\nQing Nang Shu.
+A9:02121f1c	\nObtained the Qing Nang Shu.
+A9:02121f34	Let's see now,\nI'll take a look.
+A9:02121f50	No doctor in this city.
+A9:02121f6c	Send someone for Hua Tuo?
+A9:02122044	Impose a special levy?
+A9:021220ec	New tax rate? \eC4Now %d pct.
+A9:02122120	Tax rate set to %d pct.\n
+A9:02122318	take along
+A9:02122358	Move where
+A9:02122368	Move whom?
+A9:02122380	Move?
+A9:02122390	No general or strategist, so %s\nwill be delegated. Move?
+A9:021223c8	Delivered safely.
+A9:021223d8	I'm sorry, 
+A9:021223ec	some of it 
+A9:021223f4	most of it 
+A9:02122400	\nwas taken by bandits.
+A9:0212241c	Transport where
+A9:0212242c	Every storehouse in\nthat city is full.
+A9:0212244c	Who will carry it?
+A9:02122460	Transport?
+A9:021224a4	Who will prepare?
+A9:021224bc	Carry it out?
+A9:02114550	That alliance is already made.
+A9:0211456c	You have no alliance\nwith that ruler.
+A9:021147c4	What good is war?\nPlease, stop this.
+A9:021147ec	Strife breeds hatred.\nWill you still go?
+A9:02114818	Act like this and the\npeople will turn from you.
+A9:02114840	The lord I adored was\none who knew honor.
+A9:021148d4	Diaochan has taken her own life.
+A9:02116c30	Perhaps they saw through it.
+A9:02116b74	View what?
+A9:02116c6c	As if I'd accept such\nabsurd terms!
+A9:02116a98	Really? 
+A9:02116ad4	your orders?
+A9:02116bb0	 has joined your camp.
+A9:02116b64	Cancel?
+A9:02116ae0	.
+A9:02116b34	Sleeper agent 
+A9:02116c4c	Load which data?
+A9:02116b44	View info on where
+A9:02116bf8	Press any button.
+A9:02116be0	This data can't be used.
+A9:02116b54	Officers of which city
+A9:02116b98	Will you meet them?
+A9:02116bc8	Can't hold that rank.
+A9:02116aa0	Now, 
+A9:02116b84	 is where\nthe banner was raised.
+A9:02116c14	No eligible officer.
+A9:0211a130	loyalty
+A9:0211a138	 fell.
+A9:0211a168	I've no wish to serve\nthe likes of you.
+A9:0211a190	Don't think only warriors\nknow shame.
+A9:0211a26c	Request reinforcements where
+A9:0211a280	Second city where
+A9:0211a3b8	Who will march?
+A9:0211a7b4	Who will reinforce?
+A9:0211a7d0	Who joins the joint operation?
+A9:0211a848	bring
+A9:0211a854	request
+A9:0211a85c	give
+A9:0211a864	ask for
+A9:0211a98c	Send an envoy?
+A9:0211aa74	Rejoice! I've brought\nHua Tuo with me.
+A9:0211aa98	In place of Hua Tuo, I found\na doctor named Ji Ping.
+A9:0211aac4	I couldn't learn where\nHua Tuo is.
+A9:0211aae4	 has been found.
+A9:0211aaf8	 couldn't be found,\nbut Ji Ping was.
+A9:0211ab18	 was not found.
+A9:0211ae94	 has suffered damage.
+A9:0211ae84	has struck!
+A9:0211b04c	, they say.
+A9:0211b13c	Those without virtue should\nyield the realm to the virtuous.
+A9:0211b168	Claiming the throne is treason!\nEmperor Xian laments it.
+A9:0211b190	Thrusting the emperor aside\nso cruelly will bring ruin...
+A9:0211b1c0	's face bears the\nmark of death... What a loss...
+A9:0211b1dc	's time, too,\nis running out at last...
+A9:0211b200	No one escapes fate,\nnot even 
+A9:0211b218	Telling fate is a sin, yet\n
+A9:0211b230	~
+A9:0211b244	 is not to\nbe trusted too much.
+A9:0211b268	's every move\nshould be watched closely.
+A9:0211b30c	 is where the Imperial\nSeal sleeps, they say.
+A9:0211b328	 has a treasure\nof the realm sleeping nearby.
+A9:0211b374	\nis worth seeking out.
+A9:0211b384	\ncan handle, surely.
+A9:0211b39c	The horse of a thousand li?\n
+A9:0211b3c8	 owns it, I hear.
+A9:0211b4b4	How about giving\nme a try?
+A9:0211b4d4	Why not test what\nI can do?
+A9:0211b4f0	Please, let me serve\nunder you.
+A9:0211b794	\nasking to meet you.
+A9:0211b7ac	Visit Zhuge Liang\nagain this month?
+A9:0211b7c8	Sun Bofu, why are you\ndawdling so?
+A9:0211b7f4	To this day, I've yet\nto avenge my father.
+A9:0211b824	Lord Sun Ce, do you know the\n"two Zhangs" of Jiangdong?
+A9:0211b84c	Lord Yuan Gonglu, the Han's\nfortune has run out.
+A9:0211b878	Lord Liu Xuande, you have no\nman of talent at your side.
+A9:0211b8a4	Brother, you mean to visit\nthat thatched hut again?
+A9:0211b8d0	Brother Liu, even two\nvisits were too many.
+A9:0211b8fc	My lord rules well and is\nloved by many of the people.
+A9:0211b92c	Pawn the Imperial Seal and\nborrow troops from Yuan Shu.
+A9:0211b958	I'll pledge the Imperial Seal.\nPlease, lend me troops.
+A9:0211b988	Invite these two, and your\ngreat work can be done.
+A9:0211b9b4	Obey Heaven's will and\nascend the throne.
+A9:0211b9d4	West of Xiangyang, on Longzhong\nhill, lives a great sage.
+A9:0211ba00	Let's send someone\nto summon him.
+A9:0211ba28	"Crouching Dragon" in name\nonly, just a country scholar.
+A9:0211ba50	Won't you please take my\ndaughter into your service?
+A9:0211ba78	Pawn the\nImperial Seal
+A9:0211ba88	Lend 3000 troops\nand 5 horses
+A9:0211baa8	Visit the two\nyourself
+A9:0211bac4	Take the\nthrone
+A9:0211bad4	Visit Crouching\nDragon's hut
+A9:0211bae8	Visit Crouching\nDragon again
+A9:0211baf8	Visit the hut\na third time
+A9:0211bb0c	Let Wang Yun's\ndaughter serve
+A9:0211bb28	My strength is small, but\nI'll give it my all.
+A9:0211bb50	When will you avenge your\nlate father, Sun Jian?
+A9:0211bb7c	I'll return the troops\nI've borrowed in due course.
+A9:0211bba4	You could even declare\nyourself emperor...
+A9:0211bbc8	If you go yourself, both\nwill surely agree.
+A9:0211bbf4	Miss this chance and you'll\nregret it later.
+A9:0211bc1c	Only you, of Earth's virtue,\ncan succeed Fire's.
+A9:0211bc40	Decline the throne now and\nyou defy Heaven's will.
+A9:0211bc70	The Crouching Dragon's time\nhas finally come, it seems.
+A9:0211bc9c	A pity! The dragon never\ngets his hour to soar.
+A9:0211bcc0	If big brother's going, I'm\nnot staying behind alone!
+A9:0211bce8	I'll do a hundred times\nthe work that one does!
+A9:0211bd08	Brother, your respect for\nthe wise humbles me.
+A9:0211bd2c	Brother, we stand\nwith you.
+A9:0211bd4c	Please, take good care\nof Diaochan.
+A9:0211bd74	And I'd been thinking of\ngiving you my daughter...
+A9:0211bdb8	Sun Ce pawned the Imperial Seal\nfor troops from Yuan Shu.
+A9:0211bde8	We've told the whole land\nthat you took the throne.
+A9:0211be14	Yuan Shu has declared\nhimself emperor at last.
+A9:0211be34	Sadly, Zhuge Liang\nwas away.
+A9:0211be54	Once again, Zhuge Liang\nwas away.
+A9:0211be70	At last, we've met\nZhuge Liang.
+A9:0211be94	They may be planning\nto invade us.
+A9:0211bec0	It seems they have their\neye on Jiangdong.
+A9:0211bee4	Lords across the land\nare in an uproar.
+A9:0211bf08	They say no one knows\nwhen he'll be back.
+A9:0211bf2c	They say he left yesterday\nwith a friend.
+A9:0211bf54	But Zhuge Liang hesitates\nto leave his hut.
+A9:0211c084	Please, Master, grant me\nyour teaching.
+A9:0211c0ac	I'm still young and of no\nuse to you, General.
+A9:0211c0d4	How many these days\nside with traitors!
+A9:0211c0fc	To bring peace to the world,\nplease lend me your strength.
+A9:0211c124	Your heart, General, has\nmoved me, Kongming, deeply.
+A9:0211c14c	To restore the House of Han,\nI'll follow Imperial Uncle Liu.
+A9:0211c2d4	Why would a beauty like\nyou come to me?
+A9:0211c2fc	I thought you, my lord, could\nlead the world to peace.
+A9:0211c328	You think far too\nmuch of me.
+A9:0211c348	What I can do is\nnothing much.
+A9:0211c370	My lord, you don't know\nyourself very well.
+A9:0211c394	Let me show you\nthe real you...
+A9:0211c3ec	 was a sleeper!
+A9:0211c3f8	 turned traitor!
+A9:0211ca54	Note
+A9:0211ed98	To %s's army, for its aid,\n
+A9:0211eddc	From %s, in thanks for aid,\n
+A9:0211ee54	To %s's army,\nwhich aided us,
+A9:0211ee70	we sent %u gold\nand %lu food.
+A9:0211ee90	From %s, in thanks for aid:
+A9:0211eea8	%u gold and\n%lu food received.
+A9:0211eec8	We couldn't pay %s's army\nwhat was promised,
+A9:0211eefc	so we gave %d pct. of our\nrealm's wealth.
+A9:0211ef20	%s couldn't pay\nwhat was promised,
+A9:0211ef40	so something else was given.
+# tables of single characters and dots: not text
+A9:0211c5e8	-
+A9:0211c5f0	-
+A9:0211c608	-
+A9:0211c888	-
+A9:0211cab0	-
+A9:0211cab4	-
+A9:0211cac0	-
+A9:02171308	-
+A9:0217130c	-
+A9:02171310	-
+A9:0211b3b4	The only true steed is\n
+A9:0211b424	.
+A9:0211fb20	~
+A9:0212011c	Our terms: 

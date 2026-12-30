@@ -1,0 +1,524 @@
+# labels, names of skills, scenarios and challenges (written by the main session)
+00:02318e74	Create Ruler
+00:02318e80	Create Officer
+00:02318e90	Edit Officer
+00:02318e9c	Delete Officer
+00:02318ea8	Link Founding Officer
+00:02318fb0	Ruler:
+00:02318fbc	Officers:
+00:02318fd0	Specialty Items:
+01:0231b230	Back
+01:0231c07c	War
+02:023104c0	Bad Harvest
+02:023104c8	Wu Army
+02:023104d0	Epidemic
+02:023104d8	Throne
+02:023104e0	Downfall
+02:023104e8	March
+02:023104f8	Prayer
+02:02310500	Zhao Yun
+02:02310508	Nanman
+02:02310510	Debate
+02:02310518	Killing
+02:02310520	Appoint
+02:02310528	Rebellion
+02:02310530	Good Harvest
+02:02310538	Zhang Jiao
+02:02310548	Guan Yu
+02:02310550	Shu Army
+02:02310558	Flood
+02:02310560	Unity
+02:02310568	Hermit
+02:02310570	Drill
+02:02310578	Typhoon
+02:02310588	Locusts
+02:02310590	First Banner
+02:02310598	Yellow Turbans
+02:023105a8	Coalition
+02:023105b0	Lu Bu's Army
+02:023105b8	Great Victory
+02:02310720	Revolt
+02:0231072c	March North
+02:02310738	Ruler's Death
+02:02310744	Chain Scheme
+02:02310750	Three Visits
+02:0231075c	Chibi in Flames
+02:02310768	Falling Star
+02:02310774	Tao Qian Dies
+02:02310780	Duel
+02:02310798	Luoyang Burns
+02:023107a4	Sun Ce's Debut
+02:023107b0	Lu Bu, Diaochan
+02:023107bc	Guandu
+02:023107c8	Cao Cao's Rise
+02:023107d4	Peach Garden
+02:023107e0	Lords of Wei
+02:023107ec	Lords of Wu
+02:023107f8	Lords of Shu
+02:02310804	Kongming Dies 1
+02:02310814	Kongming Dies 2
+02:02310834	Officer File
+02:02310844	Event Pictures
+02:02310854	Basic Items
+02:02310864	Specialty Items
+02:023109e8	Not found
+02:02310a40	Link Founding:
+02:02310e90	Opponent: preparing
+02:02311000	Gear:
+02:02311120	War%3d 
+02:02311128	Int%3d
+02:023114a8	Vanguard
+02:023114b0	Second
+02:023114b8	Third
+02:023114c0	Vice Gen.
+02:023114c8	General
+02:02311a64	Sw
+02:02311a68	Sl
+02:02311a6c	Th
+02:02311a70	Own
+02:02311a7c	Enemy
+02:02311c00	vs
+02:02312334	Rematch
+02:0231234c	End Game
+02:02312358	Total
+02:02312364	battles
+02:0231236c	won
+02:02312374	lost
+02:023128a0	Sending
+02:023128a8	Receiving
+A9:020f7cdc	New Ruler
+A9:020f7ce4	Yellow Turbans rise
+A9:020f7d00	Sun Quan and the three realms
+A9:020f7d1c	Jiang Wei, heir of Kongming
+A9:020f7d38	Warlords across the land
+A9:020f7d54	Liu Bei lies low in Xinye
+A9:020f7d70	Dong Zhuo's tyranny
+A9:020f7d8c	The Crouching Dragon soars
+A9:020f7e18	New Game
+A9:020f7e30	Load Game
+A9:020f7e44	Register New Officers
+A9:020f7e58	Connect to Other DS
+A9:020f7e6c	Gallery
+A9:020f7e84	Tutorial
+A9:020f7e9c	Settings
+A9:020f7eb4	Ruler
+A9:020f7ebc	Officers
+A9:020f7ec4	Register New Officers
+A9:020f7ed0	Change Entry
+A9:020f7ee0	Save Entries
+A9:020f7ef4	Load Entries
+A9:020f7f08	Finish
+A9:020f7f1c	resumed
+A9:020f7f24	started
+A9:020f7f50	Historical
+A9:020f7f58	Fictional
+A9:020f7f60	On
+A9:020f7f68	Expert
+A9:020f7f70	Beginner
+A9:020f7f78	Off
+A9:020f8000	Military
+A9:020f8008	Personnel
+A9:020f8010	Diplomacy
+A9:020f8018	Info
+A9:020f8020	Development
+A9:020f8028	Schemes
+A9:020f8030	Merchant
+A9:020f8038	Special
+A9:0211411c	Sure retreat
+A9:02114140	Charm=100 
+A9:02114444	Heals wounds
+A9:0211448c	Men
+A9:021147bc	Heal
+A9:02114914	Male
+A9:0211491c	Female
+A9:02114a28	Name
+A9:02114a30	Birthday
+A9:02114a38	Age
+A9:02114a40	Sex
+A9:02114a48	Face
+A9:02114a4c	Change Stats
+A9:02114a58	OK
+A9:02114a60	War
+A9:02114a68	Int
+A9:02114a70	Pol
+A9:02114a78	Charm
+A9:02114a80	Land
+A9:02114a88	Naval
+A9:02114a98	Page
+A9:02114aa0	Select
+A9:02114aa8	Delete
+A9:02114ba0	Less
+A9:02114ba8	More
+A9:02114bf8	Cancel
+A9:02114c20	  Choose face
+A9:02114c44	%2d/%2d
+A9:02114c50	Age %2d
+A9:02115f34	Men
+A9:02115f44	Rank
+A9:02115f4c	Loyal
+A9:02115f54	Place
+A9:02115f5c	Years
+A9:02115f6c	Morale
+A9:02115f74	Health
+A9:02115f7c	Task
+A9:02115f84	Acted
+A9:02115f94	Type
+A9:0211600c	Governor
+A9:02116014	Strategist
+A9:0211601c	People
+A9:02116024	Gold
+A9:02116028	Food
+A9:02116038	Officer
+A9:02116040	Support
+A9:02116050	Farm
+A9:02116058	Flood
+A9:02116060	Irrig.
+A9:02116068	Trade
+A9:02116070	Tax
+A9:02116078	XB
+A9:0211607c	Hvy XB
+A9:02116084	Horses
+A9:0211608c	Battleship
+A9:02116094	Assault
+A9:0211609c	Fast Boat
+A9:021160a4	Sell
+A9:021160ac	Buy
+A9:021160b4	XB Price
+A9:021160bc	Hvy Price
+A9:021160c4	Horse Pr.
+A9:021160cc	Delegate
+A9:021160d8	Ruler
+A9:021160e0	Hostile
+A9:021160fc	Kind
+A9:02116104	Effect
+A9:02116120	Owned
+A9:0211612c	No.
+A9:02116214	Ill
+A9:0211621c	Wounded
+A9:02116224	Healthy
+A9:02116230	None
+A9:02116288	Officer
+A9:0211634c	Direct
+A9:02116788	Weapon
+A9:02116798	Treasure
+A9:021167a8	Horse
+A9:021167b8	Search
+A9:021167c8	Book
+A9:02116808	Emperor Xian
+A9:02116818	Guan Lu
+A9:02116828	Medicine
+A9:02116850	Free
+A9:021168a8	Fast Boat
+A9:021168d8	Prepare
+A9:02116900	Build
+A9:02116908	Invest
+A9:02116918	 XB 
+A9:02116920	Cavalry
+A9:02116928	Infantry
+A9:02116938	Spy
+A9:02116948	Civil
+A9:02116950	Military
+A9:02116958	General
+A9:021169e0	Ji Ping
+A9:021169e8	Li Yi
+A9:02116a00	Zuo Ci
+A9:02116a08	Yu Ji
+A9:02116a20	Hua Tuo
+A9:02116a80	Adaptive
+A9:02116a88	Sima Hui
+A9:02116a90	Xu Shao
+A9:02116ab0	Data
+A9:02116ab8	Military
+A9:02116ac0	Production
+A9:02116ac8	Zixu Shangren
+A9:02116aec	Player
+A9:02116af8	Item
+A9:02116b04	Officer Info
+A9:02116b10	Officer List
+A9:02116b1c	City Info
+A9:02116b28	:Cancel
+A9:0211a5e0	Food
+A9:0211a6dc	Period
+A9:0211a748	One month
+A9:0211ac68	Morale
+A9:0211ac74	Drill
+A9:0211ac80	Development
+A9:0211ac8c	Farming
+A9:0211ac94	Flood Control
+A9:0211ac9c	Commerce
+A9:0211aca4	Prepare
+A9:0211acb0	Drill
+A9:0211acbc	Search
+A9:0211acc8	Land
+A9:0211acd4	Farming
+A9:0211ace0	Flood Control
+A9:0211acec	Commerce
+A9:0211acf8	Battleship
+A9:0211ad04	Assault Ship
+A9:0211ad10	Fast Boat
+A9:0211ad1c	%s Report
+A9:0211ad28	%s up
+A9:0211ad30	No change
+A9:0211ad50	Under way
+A9:0211ad58	2 ships done
+A9:0211ad64	Building
+A9:0211adc0	Season 1
+A9:0211ae7c	Everywhere
+A9:0211aec8	Revolt
+A9:0211b23c	...
+A9:0211b784	Diaochan
+A9:0211b78c	Zhuge Liang
+A9:0211c1a4	Liu Xuande
+A9:0211c268	The traitor 
+A9:0211f02c	City
+A9:0211f08c	Bandits
+A9:0211f184	Move
+A9:0211f194	Rise Up
+A9:0211f19c	System
+A9:0211f1a4	City Details
+A9:0211f1b8	Rest
+A9:0211f2bc	Sound
+A9:0211f2c8	Text Speed
+A9:0211f32c	Save
+A9:0211f334	Load
+A9:0211f33c	Settings
+A9:0211f348	Quit
+A9:0211f350	Goals
+A9:0211f494	Strategist
+A9:0211f65c	Persuade
+A9:0211f888	Change
+A9:0211f890	Cancel
+A9:0211f8f8	Delegate All
+A9:0211f900	Direct All
+A9:0211f908	By City
+A9:0211fc44	Recruit
+A9:0211fc4c	Reward
+A9:0211fc6c	Dismiss
+A9:0211fc74	Confiscate
+A9:02120040	Terms
+A9:02120048	Reply
+A9:02120050	Alliance
+A9:02120058	Joint Operation
+A9:02120064	Truce
+A9:0212006c	Exchange
+A9:02120074	Aid
+A9:0212007c	Demand Surrender
+A9:02120088	Break Alliance
+A9:021212d8	Rates
+A9:0212137c	Other Realms
+A9:02121384	Territories
+A9:02121390	Battlefields
+A9:0212139c	Specialty
+A9:021213a4	Realm Map
+A9:02121478	- Ruler
+A9:02121480	- Free
+A9:02121488	- %s
+A9:021214c0	Gold
+A9:021214d0	Reinforcements
+A9:021214d8	Reinforce
+A9:02121568	Commerce
+A9:02121574	Land Development
+A9:02121888	Sleeper Agent
+A9:02121890	Withdraw
+A9:02121a30	Success
+A9:02121a38	Failure
+A9:02121bb8	Turncoat
+A9:02121bc4	Forged Letter
+A9:02121bd0	Rival Tigers
+A9:02121bdc	Tiger vs. Wolf
+A9:02121dcc	Sell Food
+A9:02121dd8	Buy Food
+A9:02121de4	Buy Crossbows
+A9:02121dec	Buy Heavy XB
+A9:02121df8	Buy Horses
+A9:02122114	Tax Rate
+A9:02122138	Wander
+A9:02122148	Special Levy
+A9:02122154	Tax Rate
+A9:02122940	Conscript
+A9:02122948	Recruit Soldiers
+A9:02122a88	Transport
+A9:02122a90	Prepare War
+A9:02122abc	Reorganize
+A9:02122ac4	Build Ships
+A9:02122bac	 allied
+A9:02122d30	Offer Terms
+A9:02122d3c	Strategist
+A9:02122d48	Seize Envoy
+A9:02127104	208 The Crouching Dragon soars
+A9:02127124	221 Sun Quan and the three realms
+A9:02127144	194 Warlords across the land
+A9:02127164	201 Liu Bei lies low in Xinye
+A9:02127184	235 Jiang Wei, heir of Kongming
+A9:021271a4	189 Dong Zhuo's tyranny
+A9:021271c4	184 Yellow Turbans rise
+A9:021278d0	Ruler of %s: 
+A9:021278ec	  Escort: 
+A9:02127924	S
+A9:02127928	M
+A9:0212792c	L
+A9:0216f744	Combat
+A9:0216f74c	Surprise
+A9:0216f754	Charge
+A9:0216f75c	Feint
+A9:0216f764	Duel
+A9:0216f76c	Parry
+A9:0216f774	Deflect
+A9:0216f77c	Lone Rider
+A9:0216f784	Cav. Charge
+A9:0216f78c	Command
+A9:0216f794	Scale Wall
+A9:0216f79c	Warning Shot
+A9:0216f7a4	All-Out
+A9:0216f7ac	Volley
+A9:0216f7b4	Gate Shot
+A9:0216f7bc	Fire Arrows
+A9:0216f7c4	Snipe
+A9:0216f7cc	Rapid Fire
+A9:0216f7d4	Strategy
+A9:0216f7dc	Firefighting
+A9:0216f7e4	Fire
+A9:0216f7ec	Ambush
+A9:0216f7f4	False Order
+A9:0216f7fc	Infighting
+A9:0216f804	Refute
+A9:0216f80c	Pitfall
+A9:0216f814	Inferno
+A9:0216f81c	Control
+A9:0216f824	Taunt
+A9:0216f83c	Inspire
+A9:0216f844	Lure
+A9:0216f84c	Prayer
+A9:0216f854	Ram
+A9:0216f85c	Survival
+A9:0216f864	Matchless
+A9:0216f86c	Foresight
+A9:0216f874	Rapid Shot
+A9:0216f87c	Water God
+A9:0216f884	Critical
+A9:0216f88c	Endurance
+A9:0216f894	Blessing
+A9:0216f89c	Counter
+A9:0216f9b8	Combat
+A9:0216f9c0	Surprise
+A9:0216f9dc	Duel
+A9:0216f9e8	Parry
+A9:0216f9f4	Deflect
+A9:0216fa00	Lone Rider
+A9:0216fa0c	Cavalry Charge
+A9:0216fa18	Command
+A9:0216fa20	Scale Wall
+A9:0216fa28	Warning Shot
+A9:0216fa3c	Volley
+A9:0216fa48	Gate Shot
+A9:0216fa58	Snipe
+A9:0216fa94	Infighting
+A9:0216faa8	Pitfall
+A9:0216fab4	Inferno
+A9:0216fabc	Control
+A9:0216fafc	Survival
+A9:02170948	Reserves
+A9:02170dd0	HP
+A9:02171274	---/--
+A9:02171288	%3d/%2d
+A9:0217195c	%d
+A9:02173bf4	As you wish...
+A9:02177384	Renewal Mode
+A9:02177398	Orthodox Mode
+A9:021773b0	Challenge Scenarios
+A9:021773d0	DS Original Mode
+A9:021773e4	  adds many new elements
+A9:0217746c	  reach a goal to win: games that
+A9:02177490	  take a fairly short time,
+A9:021774b4	  good for beginners too
+A9:0217751c	War Book
+A9:02177524	Politics
+A9:0217752c	Rare Book
+A9:021796bc	Scenario 1  Quell the Turbans
+A9:021796d4	Scenario 2  Strike Dong Zhuo
+A9:021796ec	Scenario 3  Little Conqueror
+A9:02179700	Scenario 4  Battle of Guandu
+A9:02179714	Scenario 5  Three Realms Plan
+A9:0217972c	Scenario 6  The Nanman King
+A9:02179744	Scenario 7  Jiang Wei Marches
+A9:02179788	Rank
+A9:0217978c	Challenge 1  Quell the Yellow Turbans
+A9:021797a4	Player:
+A9:021797b4	He Jin
+A9:021797bc	Level:
+A9:021797cc	Goal:
+A9:021797d8	Crush all the Yellow Turbans
+A9:021797ec	Game over if:
+A9:02179800	  He Jin dies
+A9:0217980c	Rated:
+A9:02179814	Recruit officers          ★
+A9:02179834	      Invest in commerce        ★
+A9:02179858	      Years taken               ★
+A9:0217987c	Challenge 2  Strike Down Dong Zhuo
+A9:021798a4	Cao Cao
+A9:021798c8	Kill Dong Zhuo with Cao Cao's army
+A9:021798f4	  Cao Cao or Yuan Shao dies
+A9:0217990c	  another force defeats Dong Zhuo
+A9:02179930	Form alliances            ★
+A9:02179950	      Number of generals        ★★
+A9:0217999c	Challenge 3  The Little Conqueror
+A9:021799c4	Sun Ce
+A9:021799e8	Destroy four realms
+A9:02179a14	  Sun Ce dies
+A9:02179a28	Gold owned                ★
+A9:02179a48	      Ruler's tactics           ★★
+A9:02179a70	      Number of strategists     ★★
+A9:02179a98	Challenge 4  Battle of Guandu
+A9:02179ac0	Yuan Shao
+A9:02179ae8	Destroy Cao Cao's realm
+A9:02179b10	  Yuan Shao dies
+A9:02179b24	Number of large cities    ★★
+A9:02179b44	      Release prisoners         ★
+A9:02179b68	      Years taken               ★★
+A9:02179b90	Challenge 5  The Three Realms Plan
+A9:02179bb8	Liu Bei
+A9:02179be0	Take Xiabian, Hanzhong, Zitong,
+A9:02179bfc	  Yong'an, Jiangzhou, Chengdu, Jianning
+A9:02179c30	  Liu Bei or Zhuge Liang dies
+A9:02179c50	Public support            ★★
+A9:02179c70	      Number of officers        ★★
+A9:02179cc0	Challenge 6  The Nanman King's Advance
+A9:02179cec	Meng Huo
+A9:02179d14	Take Chengdu, Luoyang, Xuchang
+A9:02179d28	  and Jianye
+A9:02179d50	  Meng Huo dies
+A9:02179d64	Specialty items           ★★★
+A9:02179d88	      Duels won by Meng Huo     ★★★
+A9:02179db0	      Kills by [Charge]         ★★★
+A9:02179dd8	Challenge 7  Jiang Wei Marches North
+A9:02179e00	Liu Shan
+A9:02179e28	Take Luoyang, Chang'an, Xuchang;
+A9:02179e3c	  behead Sima Yi and Cao Rui
+A9:02179e74	  Jiang Wei or Liu Shan dies, or others
+A9:02179e94	  defeat Cao Rui or Sima Yi
+A9:02179eb8	Strengthen Jiang Wei      ★★★
+A9:02179edc	      Win without losses        ★★★
+A9:02179f04	      Years taken               ★★★
+A9:02179f2c	Recruit officers
+A9:02179f3c	Invest in commerce
+A9:02179f48	Years taken
+A9:02179f54	Form alliances
+A9:02179f60	Number of generals
+A9:02179f78	Gold owned 
+A9:02179f84	Ruler's tactics
+A9:02179f94	Number of strategists
+A9:02179fa0	Number of large cities
+A9:02179fac	Release prisoners 
+A9:02179fc8	Public support
+A9:02179fd4	Number of officers
+A9:02179fec	Specialty items
+A9:02179ffc	Duels won by Meng Huo
+A9:0217a010	Kills by [Charge]
+A9:0217a01c	Strengthen Jiang Wei
+A9:0217a028	Win without losses
+A9:020f8070	Spring
+A9:020f8074	Summer
+A9:020f8078	Autumn
+A9:020f807c	Winter
+A9:020f8080	\eC0%3d %s, mo.%2d
+A9:020f811c	Is this OK?\n

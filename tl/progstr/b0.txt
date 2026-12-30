@@ -1,0 +1,261 @@
+01:0231b1e8	Day %2d
+01:0231b204	 Battle
+01:0231b238	%s's Tactics
+01:0231b4b4	Attack?
+01:0231b4d4	Check for hidden\ntroops!
+01:0231b4f0	The enemy has appeared!
+01:0231b504	Whoa! Enemy troops!
+01:0231b514	We've been ambushed!
+01:0231b538	We ambushed the enemy!
+01:0231b54c	Which way?
+01:0231b560	Mobility left: %2d
+01:0231b570	What will you do?
+01:0231b580	%s's mobility is\nnow %w.
+01:0231b5a0	A unit is on the route.\nChange the route?
+01:0231b5d8	Move %d turns: %d/%d
+01:0231b5f4	Choose the route.
+01:0231b66c	Charge!
+01:0231b674	Attack!
+01:0231b680	Not possible on a castle.
+01:0231b694	Shoot where?
+01:0231b6ac	Arrows %w
+01:0231b6b4	Shoot!
+01:0231b6bc	Smash that gate!
+01:0231b6d0	Aim for their general!
+01:0231b6e0	Taste my rapid-fire bows!!
+01:0231b71c	All together, shoot!
+01:0231b72c	Come, if you don't fear death!
+01:0231b748	Now!
+01:0231b754	Take that!
+01:0231b760	%s is\nenraged!
+01:0231b77c	Wait in a parry stance.\nAre you sure?
+01:0231b7a8	Wait in a deflect stance.\nAre you sure?
+01:0231b7d4	Climb which wall?
+01:0231b7ec	Don't look back!\nClimb to the top!
+01:0231b80c	Scaling the wall failed.
+01:0231b824	Charge where?
+01:0231b89c	Which way?
+01:0231b8b0	Set it ablaze!
+01:0231b8bc	A sudden gale has\nspread fire to our side!
+01:0231b8e0	Success!
+01:0231b8f0	It failed.
+01:0231b900	An enemy is adjacent.
+01:0231b914	The commander can't.
+01:0231b928	Set an ambush?
+01:0231b938	Hide in the brush and lie\nin wait for the foe!
+01:0231b9bc	Not enough gold.
+01:0231b9cc	Which unit?
+01:0231b9e0	%s is a sleeper agent!
+01:0231b9f8	%s is a turncoat!
+01:0231ba10	That was the enemy ruler!
+01:0231ba24	Which unit?
+01:0231ba3c	No sleeper agents.
+01:0231ba50	No turncoats.
+01:0231ba78	Perish by my scheme!
+01:0231ba8c	Use it on which unit?
+01:0231baa8	Send false orders to the foe!\nThrow them into disarray!
+01:0231bad4	Put out the fire?
+01:0231bae4	Don't panic!\nPut out the fires around us!
+01:0231bb08	Taunt whom?
+01:0231bb1c	Coward!\nYou dare stand before me?!
+01:0231bb5c	The taunt failed.
+01:0231bb88	Inspire the troops?
+01:0231bb98	Rise up!\nThis battle is ours!!
+01:0231bbbc	%s's army\nmorale rose.
+01:0231bbd8	Lure them?
+01:0231bbe8	Surrender! Do so and you'll\nget an even higher post!
+01:0231bc18	%s's army\nmorale fell.
+01:0231bc50	The lure failed.
+01:0231bc78	Right is on our side here!
+01:0231bc98	%s's loyalty\nfell.
+01:0231bcb4	The refutation failed.
+01:0231bce0	Offer a prayer?
+01:0231bcf0	Heavens!\nGrant us your blessed rain!!
+01:0231bd14	%s's prayer\nhas brought rain.
+01:0231bd34	The prayer failed.
+01:0231bd48	Use a Survival skill?
+01:0231bd60	Store the rainwater!\nGather up food!!
+01:0231bd98	Leave this to me.
+01:0231bdb4	%s has been healed.
+01:0231bdc8	Healing failed.
+01:0231bddc	Which gate?
+01:0231bdec	Ready the ram!\nBreak down that gate!!
+01:0231be20	Set it ablaze!\nBurn everything around!!
+01:0231beb0	%s's Info
+01:0231bec8	Retreat the whole army?
+01:0231bf0c	Place %s.
+01:0231bf20	Only castles can sortie.
+01:0231bf38	No more units can sortie.
+01:0231bf50	No officer can sortie.
+01:0231bf6c	There's nowhere to sortie.
+01:0231bf88	This can't be undone.\nProceed?
+01:0231bfac	Suspend the game.\nAre you sure?
+01:0231bfd4	Saving.\nPlease wait.
+01:0231bff8	Can't save data.\nTurn off the power and\nreinsert the DS Card.
+01:0231c044	Save complete.\nTouch to turn off the power.
+01:0231c2e0	Choose a button.
+01:0231b19c	, Morn
+01:0231b1a4	, Noon
+01:0231b1ac	, Night
+01:0231b1d0	Clear
+01:0231b1d8	Cloudy
+01:0231b1dc	Rain
+01:0231b1e0	Fog
+01:0231b490	Lord %s, %s\nis right next to us!
+01:0231b45c	Spring an ambush
+01:0231b468	Which way?\n
+01:0231b47c	Not enough mobility.
+01:0231b644	No enemy was there!
+01:0231b65c	Where?
+01:0231b844	Success!\nThe enemy is shaken.
+01:0231b864	It seems they saw through us.
+01:0231b880	The fire died before %s!
+01:0231b96c	The pledge was broken!\n%s did not defect.
+01:0231b998	%s didn't\nheed our persuasion.
+01:0231bee0	There's no city to\nretreat to!
+01:0231c074	Strategy
+A9:0216f720	%s/
+A9:0216f990	Set up your game settings.
+A9:0216fb24	%s mastered "%s Lv%d"!
+A9:0216ff30	Place %s.
+A9:0216ffac	Dig a pitfall?
+A9:0216ffc4	Dig where?
+A9:0216ffdc	Left %W
+A9:021700e8	%s\ncan't move at all!!
+A9:02170158	Use the\n"Five Beasts' Soul"?
+A9:02170178	Five sacred beasts appeared\nand swallowed enemy troops!
+A9:021701a0	 ran out of food\nand could not fight on
+A9:021701c0	's ruler
+A9:021701c8	 was defeated
+A9:021701d0	\nwas defeated
+A9:021701dc	 was wiped out
+A9:021701e8	 was wiped out
+A9:021701f4	 retreated in full
+A9:02170204	The castle was taken
+A9:02170214	's castle fell
+A9:02170224	 was held to the last
+A9:02170230	 did not fall.
+A9:0217024c	's ruler\n
+A9:02170258	went wandering, so\n
+A9:02170268	's army surrendered.
+A9:02170294	The battle goes on next month.
+A9:021704b4	%s's army has arrived.
+A9:021704c8	%s's reinforcements\nhave arrived.
+A9:02170870	War
+A9:021708a0	Dooryaaaaah!
+A9:021708b8	Uooooooryaaah!
+A9:02170954	\eB9Where should %s\n
+A9:02170964	fall back to?
+A9:02170a98	Who should retreat?
+A9:02170ac8	Who should defect?
+A9:02170b28	Who should carry the food?
+A9:02170ca8	%s's army betrayed us!
+A9:02170cbc	%s is now the\ncommander.
+A9:02170d2c	Out of my way!
+A9:02170d38	The gate is open!
+A9:02170dc8	%s's 
+A9:02170de8	\ndropped.
+A9:02170f78	%s has refused\nthe duel.
+A9:02170fe0	Pitfalls may lurk on\nthis ground.\nFind and remove them!
+A9:02171014	We removed the pitfall.
+A9:021710ec	%s was chased down\nand lost %d men.
+A9:0217111c	We chased the retreating\n%s and hit them hard.
+A9:021711b4	Arrows\n
+A9:021711bc	Warn\n
+A9:021711c4	Shot\n
+A9:021711cc	Flame\n
+A9:021711d4	Snipe\n
+A9:021711dc	Rapid\n
+A9:021711e4	Normal\n
+A9:021711ec	Surprise\n
+A9:021711f4	Feint\n
+A9:021711fc	Parry\n
+A9:0216ff48	Digging a pitfall here\nwould be the best plan.
+A9:0216ff6c	I have a fine plan.
+A9:0216ff84	Dig pitfalls, and the enemy\nwill dwindle on its own.
+A9:02170004	Unless we put out this fire,\nwe'll burn to death!
+A9:0217002c	Fire is all around us,\nand the men are shaken!
+A9:02170054	At this rate, our food\nwill burn up!
+A9:02170078	There may be pitfalls.\nPlease take care.
+A9:0217009c	Our planted officer has\ntaken the field!
+A9:021700c0	The one who vowed to defect\nhas taken the field!
+A9:02170120	%s burned to death.
+A9:02170134	Alas, %s\nburned to death.
+A9:021702b4	You must have heard about\nthe truce already.
+A9:021702e4	If it's an order, I suppose\nwe must withdraw...
+A9:0217030c	Then please pull back your\ntroops without delay.
+A9:0217032c	We'll settle this another\ntime!
+A9:02170354	With no ground left to yield,\nI can't go back empty-handed.
+A9:0217037c	Defying our lord's command is\nunworthy of a general!
+A9:021703a4	Only one path remains\nto us...
+A9:021703c8	We will hold this place,\nI swear it!
+A9:021703e8	That's all ancient\nhistory now.
+A9:02170404	You would defy our late\nlord's wishes?
+A9:02170428	So be it.\nNow, prepare yourself!
+A9:02170460	Our food's gone... I must\nsettle this quickly.
+A9:02170488	We're out of food.\nThe men's morale will sink!
+A9:021704e8	Never heard of %s?\nThen come at me!
+A9:0217050c	My name is %s.\nSurely you've heard it!
+A9:02170528	I am %s!\nHave at you!
+A9:02170548	You dodged my blade?\nNot bad at all.
+A9:0217056c	I underrated you.\nNow I fight in earnest!
+A9:02170594	As expected of %s.\nNo easy foe, I see.
+A9:021705b8	With skill like that, you'll\nnever take my head!
+A9:021705dc	You're no match for me.
+A9:021705f4	What's wrong? Getting tired?
+A9:0217060c	Fighting you is\na waste of time.
+A9:02170628	Even if we both fall,\nI'll cut you down!
+A9:02170650	To die in battle is a\nwarrior's dearest wish.
+A9:02170670	It's not decided\ntill it's over!
+A9:02170690	So there was still\na man like this!
+A9:021706ac	At long last, I've met\na real man!
+A9:021706c8	I'll remember\nyour name.
+A9:021706e0	Well fought, for a foe. Next\ntime won't go so well!
+A9:02170704	I'll let you off\nfor today.
+A9:02170724	Playtime's over.\nNow I'm getting serious!
+A9:0217074c	Hraa, hraa, hraaaah!
+A9:02170760	I never thought we'd have\nto fight like this.
+A9:02170784	If you fall to my blade,\nyou'll have no regrets.
+A9:021707b0	Here I come!
+A9:021707b8	Forgive me.
+A9:021707c0	No mercy next time.\nCome prepared!
+A9:021707e4	Gah!
+A9:021707ec	Gwaaaaah!
+A9:021707fc	I won't die...
+A9:02170810	I won't die...\nUgh!
+A9:0217082c	Is there no officer\nwith any backbone?!
+A9:02170850	This battle is as good\nas decided!
+A9:021708d0	Phew...
+A9:021708d8	Showing your back to a foe?\nAnd you call yourself a warrior!
+A9:021708fc	Coward! They'll laugh at you\nfor generations!
+A9:0217091c	Phew...\nLooks like I got away.
+A9:0217093c	?
+A9:02170978	That unit is on our side!\nDo you mean to betray us?
+A9:02170c8c	%s fell for\nthe enemy's scheme.
+A9:02170c78	%s retreated.
+A9:02170cd4	%s\nis our captive!
+A9:02170ce8	%s\nwas captured!
+A9:02170cfc	While retreating, 
+A9:02170d4c	%s was hit by an\narrow and wounded!
+A9:02170d6c	%s was hit by an\narrow and badly wounded!
+A9:02170d90	%s was wounded!
+A9:02170da4	That charge wounded\n%s!
+A9:02170df8	%s has died.
+A9:02170e1c	 challenged us to a duel!
+A9:02170e38	 took up the fight
+A9:02170e40	Taking your head would win me\nno glory.
+A9:02170e68	A general needs to move men,\nnot swing a blade.
+A9:02170e90	Facing you, I'd need more\nlives than I have.
+A9:02170eb8	I can't win on strength.\nI'll beat you with wits!
+A9:02170edc	%s accepted without\nwaiting for your orders.
+A9:02170f08	The likes of you I'll sweep\naway in one stroke!
+A9:02170f30	Beat me? Not in a thousand\nyears! Ptooey!
+A9:02170f54	Ha ha ha ha!\nDon't make me laugh!
+A9:02170f9c	What a pathetic sight.\nThough it suits you lot!
+A9:02170fc4	That I, of all people,\nshould slip up...
+A9:0217102c	O-oh no!\nThat was our own side!
+A9:02171048	What on earth is going on?\nWe can't move like this!
+A9:02171078	Our sleeper agent %s\nhas defected.
+A9:02171098	As promised, %s\nhas come over to us!
+A9:021710b4	%s was persuaded\nand came over.
+A9:021710d0	%s has defected.

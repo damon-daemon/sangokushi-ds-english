@@ -1,0 +1,161 @@
+00:02318b2c	Choose from the menu.
+00:02318b6c	Enter a name.
+00:02318b84	(Max. 3)
+00:02318bf4	Enter a name.
+00:02318c10	(Max. 12)
+00:02318c2c	Enter the birth month.
+00:02318c60	Enter the birth day.
+00:02318c90	Enter the age.
+00:02318cb4	Choose the gender.
+00:02318ccc	Allot the ability points.
+00:02318ce8	Confirm the abilities.
+00:02318d00	Officer data has been set.
+00:02318d1c	Save the data?
+00:02318d34	Delete this officer. Is this OK?
+00:02318d58	Saving.
+00:02318d68	Do not turn off the power.
+00:02318d84	Choose what to change.
+00:02318da4	Choose a new officer to edit.
+00:02318dc8	Choose a new officer to delete.
+00:02318e08	Choose a Link Founding officer.
+00:02318e28	Delete Link Founding data?
+00:02318eb8	Choose a face.
+00:02319060	Choose a Link Founding specialty item.
+02:0231096c	Officers shown above  %02d/%2d
+02:02310994	Event art shown above  %01d/8
+02:023109f0	Basic Items shown above  %01d/3
+02:02310a18	Specialty Items shown above  %01d/9
+02:02310d40	Use new officers?
+02:02310d58	Choose an officer.
+02:02310d70	Exchanging new officer data
+02:02310d90	Search for an opponent?
+02:02310da8	Searching for a\nwireless play opponent
+02:02310dd4	Opponent found!
+02:02310e0c	Communication error.\n
+02:02310e1c	Start over from the beginning.
+02:02310e38	Search for a\nDownload Play opponent?
+02:02310e64	Searching for a\nDownload Play opponent
+02:02310f68	Sending data to opponent
+02:02310f84	The other DS canceled the link.
+02:02310fa8	Choose an item.
+02:02310fdc	Link Duel Fighters
+02:02310ff4	  Officer %w:
+02:02311064	Choose the match type.
+02:02311080	Elimination\n
+02:0231108c	 Winners fight till beaten.\n
+02:023110a8	 Beat their General to win.
+02:023110c4	Point Match\n
+02:023110d0	 Vanguard, Second, Third,\n
+02:023110ec	 Vice General, General:\n
+02:02311108	 first to 3 wins takes it.
+02:023111f8	Choose 5 officers.\n
+02:02311210	Touch in time with the\ncount on the left.\n
+02:02311240	If you both pick the same\nofficer, better timing\n
+02:02311274	gets that officer.\n
+02:02311284	Weigh more than War,\n
+02:0231129c	and something just\n
+02:023112b4	might happen!
+02:023112e4	Your rival is choosing.
+02:023114d4	Time your presses of the\n
+02:023114e8	Sweep, Thrust and Slash\n
+02:023114fc	buttons well.\n
+02:02311510	Better timing wins\n
+02:02311528	the right to attack.\n
+02:02311538	Sweep > Slash > Thrust,\n
+02:02311550	and Thrust beats Sweep.\n
+02:02311564	Even if you attack first,\n
+02:0231157c	with a button weaker than\n
+02:02311590	your rival's, you'll be\n
+02:023115a4	stopped and countered.\n
+02:023115bc	Enemy officers'\nWar fell
+02:023115dc	Enemy officers'\nWar rose
+02:023115fc	Our officers'\nWar fell
+02:0231161c	Our officers'\nWar rose
+02:0231163c	Enemy officers'\nIntelligence fell
+02:0231165c	Enemy officers'\nIntelligence rose
+02:0231167c	Our officers'\nIntelligence fell
+02:0231169c	Our officers'\nIntelligence rose
+02:023116bc	Both sides' officers'\nIntelligence fell
+02:023116dc	Both sides' officers'\nIntelligence rose
+02:023116fc	Enemy officers'\nInt and War fell
+02:02311724	Enemy officers'\nInt and War rose
+02:0231174c	Our officers'\nInt and War fell
+02:02311774	Our officers'\nInt and War rose
+02:0231179c	Both sides' officers'\nInt and War fell
+02:023117c4	Both sides' officers'\nInt and War rose
+02:0231180c	Opponent is setting the order.
+02:02311828	:\nI have a clever plan.
+02:02311840	:\nTaste our might!
+02:02311870	:\nBacks to the river we fight!
+02:023118a8	:\nHeaven, lend us your strength!
+02:023118d8	:\nSecuring food is what\nwins battles!
+02:023118fc	:\nIt hardly needs\nsaying.
+02:0231191c	:\nOur food is well secured.
+02:0231194c	:\nIs that 
+02:02311968	? To face\none so famed is an honor!
+02:0231198c	:\nCan that be?!\n
+02:023119a4	:\nFollow me!\nSeize the victory!
+02:02311a04	:\nOho, schemes are flooding\nmy head!
+02:02311a88	I am 
+02:02311a94	!\nIf you don't value your\nlife, step forward!
+02:02311ab4	's\nWar rose
+02:02311b10	:\nI wish we had not met\nas foes.
+02:02311b3c	 is\nshaken
+02:02311b88	:\nHold the line!\nSurround the enemy!
+02:02311ba8	's\nmorale rose
+02:02311bf8	Bout %d\n
+02:02311c04	Turn %d\nPick an attack button\nwith good timing
+02:02311c38	Won on timing!
+02:02311c4c	Lost on timing..
+02:02311c64	's %s attack!\n%d damage dealt
+02:02311c84	's %s attack!\n
+02:02311c90	 blocked the attack
+02:02311ca0	's counter!\n%d damage dealt
+02:02311cc0	The long fight has\nworn down stamina
+02:02311cdc	 is spent
+02:02311cf4	:\nValor alone, you see,\nbears no fruit!
+02:02311d18	's\nWar and Intelligence\nrose
+02:02311e04	:\nSet it ablaze!
+02:02311ea4	:\nMy weapon is this tongue!
+02:02311f64	:\nNow! Charge!!
+02:02312014	:\nDraw them in!\nRain arrows on them!!
+02:02312114	:\nThis blade is coated\nin poison! Hee hee hee
+02:0231213c	's\nmorale fell
+02:02312214	:\nSet the ambush, and\ndon't be seen. Heh heh...
+02:0231233c	Change/retry
+02:02312944	Too few new rulers/officers.\n
+02:02312964	Choose a ruler.\n
+02:0231297c	Choose a ruler.
+02:02312994	Choose 3 officers to follow.\n
+02:023129b8	Choose your officers.
+02:023129d4	There are no specialty items.\n
+02:023129f0	Choose an item.\n
+02:02312a0c	Choose an item. 0-5
+02:02312a2c	Is this setup OK?
+02:02312a48	Search by DS wireless for\nsomeone to send to?
+02:02312a7c	Searching for someone to\nsend the founding data to
+02:02312acc	Sent.
+02:02312adc	Search by DS wireless for\nsomeone to receive from?
+02:02312b10	Searching for someone to\nsend you founding data
+02:02312b64	Received.
+02:02312b74	Accept this data?
+02:02312b90	Founding data already exists.\nOverwrite it?
+02:02312bbc	The data couldn't be saved.\n
+02:02312bdc	Turn off the power and\n
+02:02312bf8	reinsert the DS Card.
+02:02311130	Time it: pick your 1st officer.
+02:02311158	Time it: pick your 2nd officer.
+02:02311180	Time it: pick your 3rd officer.
+02:023111a8	Time it: pick your 4th officer.
+02:023111d0	Time it: pick your 5th officer.
+02:0231132c	Choose your 1st officer.
+02:02311348	Choose your 2nd officer.
+02:02311364	Choose your 3rd officer.
+02:02311380	Choose your 4th officer.
+02:0231139c	Choose your 5th officer.
+02:02311430	Choose your Vanguard.
+02:02311448	Choose your Second.
+02:02311460	Choose your Third.
+02:02311478	Choose your Vice General.
+02:02311490	Choose your General.
+02:023117f0	:\nHeh heh, what a foolish move.

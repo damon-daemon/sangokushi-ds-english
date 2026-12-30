@@ -1,0 +1,131 @@
+01:02321ee0+2	Charging in blindly, trusting numbers, is no mark of a first-rate tactician.
+01:02321f34+1	Scaling Walls
+01:02321f4c+2	Among the items is Red Hare, the steed made famous by the Three Kingdoms novel.
+01:02321f8c+3	An officer riding it gets 2 more mobility for the unit and can always escape safely from the battlefield.
+01:02321fec+3	It's a practical item, so give it to an officer who fights, not hoard it as a greedy ruler.
+01:0232204c+1	Here's a trick using Red Hare.
+01:02322074+3	Give Red Hare's owner troops with drill 100, and you get an infantry unit with mobility 8.
+01:023220d8+2	At 8, waiting just once gives the mobility 9 needed for Scale Wall.
+01:02322114+2	A steed that even leaps walls! No item is more useful on the battlefield.
+01:02322160+1	Do make good use of it.
+01:02322180+2	Several units next to the enemy attack all at once.
+01:023221b4+1	Surprise
+01:023221bc+3	Strike without any counterattack. Only usable when an Ambush unit is next to an enemy.
+01:02322224+1	Archery
+01:0232222c+2	Attack from afar with no counterattack (crossbow units only).
+01:0232227c+2	Attack from afar with no counter and set the ground on fire (crossbow units only).
+01:023222dc+3	Hit the enemy again and again. Deals more damage, but your own unit suffers more too.
+01:02322344+4	Duel an adjacent enemy officer. Refusing lowers the unit's morale. The winner may capture the loser.
+01:023223c4+1	Normal
+01:023223cc+1	Attack an adjacent enemy unit.
+01:023223f4+1	Number of Pitfalls
+01:02322404+3	When another realm invades, a strategist sent into battle may advise you to dig pitfalls.
+01:0232246c+2	This is a kind of scheme: enemy units that fall in lose soldiers.
+01:023224bc+2	Your chance to dig pitfalls depends on the Int of the strategist in the fight.
+01:023224f0+2	The higher the Int, the better the odds of getting that advice.
+01:02322524+3	Int also sets how many you can dig: 5 pits at 100 or more, and 6 at 106 or more.
+01:02322584+3	If you fall into one, the higher the Int of the unit's officer, the less harm you take.
+01:023225e0+2	Expect pitfalls when attacking a city that has a strategist.
+01:0232261c+1	Beating Pitfalls
+01:0232262c+1	They're a real headache for attackers.
+01:0232265c+3	You bring a huge army, only to lose troops before even reaching the enemy. How deflating!
+01:023226c0+2	And watching a brave officer's unit march right into a pit is just pitiful.
+01:02322710+2	So here's one way to deal with pitfalls.
+01:0232273c+2	Make a unit with very few soldiers and send it on ahead.
+01:0232277c+2	With so few soldiers, little is lost if the lead unit falls in.
+01:023227b8+2	The other units just follow its path and stay out of the pits.
+01:023227f8+2	It's rough on the officer out front, but they'll have to bear it for victory.
+01:0232284c+2	You can also spot pitfalls by attacking empty ground.
+01:0232288c+2	If you won't sacrifice troops, advance carefully, attacking your path as you go.
+01:023228e4+1	Naval Battles
+01:023228f4+3	Unlike land battles, a burning warship keeps burning unless you put it out with Firefighting.
+01:02322968+2	Even on the water, fire is the key, and it often decides who wins.
+01:023229bc+2	You can close in and use Fire, but here Fire Arrows are what really help.
+01:02322a00+3	Stop enemies with Fire Arrows from afar. While they fight the flames, surround them and attack all out.
+01:02322a70+2	Always bring crossbow units into naval battles and crush them with Fire Arrows.
+01:02322ab8+1	Beware of Schemes
+01:02322ac8+7	Along with pitfalls, schemes plague attackers. Even with officers of high War, a defending strategist can hit you with Infighting, making you attack your own side, or a False Order that halts your advance.
+01:02322bb4+4	To avoid this, first check whether the city you're attacking has a strategist. If it does, it's wise not to send officers with low Int.
+01:02322c38+3	If you must send them, keep them away from your other units to avoid Infighting.
+01:02322ca4+2	Charging in blindly, trusting numbers, is no mark of a first-rate tactician.
+01:02322cf4+1	Archery
+01:02322cfc+2	Attack from afar with no counterattack (crossbow units only).
+01:02322d50+1	Attack with no counterattack.
+01:02322d78+3	Hit the enemy again and again. Deals more damage, but your own unit suffers more too.
+01:02322de0+2	Attack and draw the enemy to you for 2 turns.
+01:02322e20+4	Duel an adjacent enemy officer. Refusing lowers the unit's morale. The winner may capture the loser.
+01:02322ea8+2	Cuts damage from melee attacks for 1 turn.
+01:02322ee8+2	Cuts damage from ranged attacks for 1 turn.
+01:02322f28+4	A lone officer charges and wounds the foe. No counterattack, and enemy morale falls too.
+01:02322f8c+4	Heavy damage to an enemy 1 to 2 spaces away. May also leave them confused for 2 turns.
+01:02322ff8+1	Climb the wall and get into the city.
+01:02323028+2	Attack; may also confuse the foe 2 turns.
+01:0232306c+2	Several units next to the enemy attack all at once.
+01:023230ac+1	Ranged attack on several units.
+01:023230dc+1	Ranged attack on the gate.
+01:02323108+2	Attack from afar with no counter and set the ground on fire (crossbow units only).
+01:0232316c+2	A ranged attack with a high chance of wounding the enemy officer.
+01:023231b0+2	A ranged attack that does heavy damage.
+01:023231e4+3	Set adjacent ground or ships on fire. Enemies still there next turn lose soldiers.
+01:0232324c+3	Hide in grass, woods or hills. When an enemy is adjacent, you can use Surprise under Attack.
+01:023232a0+1	Using Ambush
+01:023232b0+2	Is anything on the battlefield more annoying than fog?
+01:023232e4+4	You can't see anything around your unit, and if you move rashly into an enemy's space, you may take a fierce surprise attack.
+01:02323368+2	It's best not to move then, but you can also turn the fog to your advantage.
+01:023233b8+2	You normally can't ambush while next to an enemy unit, but fog makes it possible.
+01:023233fc+3	Then wait for the fog to lift and spring a surprise on the adjacent enemy for a crushing blow.
+01:0232345c+3	You need ground fit for ambush (grass, woods, hills), but lying in wait in the fog has real flair.
+01:023234d8+4	Turns officers sent in as Sleeper Agents, those who agreed to defect through Turncoat, and those with low loyalty.
+01:02323564+1	Infighting
+01:0232356c+3	Make adjacent enemy units fight each other. Works better the lower the enemy's Int.
+01:023235d0+5	Feed false news to nearby enemy units to stop them. Higher Int widens the range. Works better the lower the enemy officer's Int.
+01:02323668+1	Put out the fire in the unit's space.
+01:02323698+3	Set adjacent ground or ships on fire. Enemies still there next turn lose soldiers.
+01:02323700+3	Hide in grass, woods or hills. When an enemy is adjacent, you can use Surprise under Attack.
+01:0232375c+5	Feed false news to nearby enemy units to stop them. Higher Int widens the range. Works better the lower the enemy officer's Int.
+01:023237f8+3	Make adjacent enemy units fight each other. Works better the lower the enemy's Int.
+01:0232385c+1	Lowers enemy loyalty.
+01:0232387c+1	Fire over a wide area around the space.
+01:023238b0+1	Draws the enemy to you for 3 turns.
+01:023238dc+4	Turns officers sent in as Sleeper Agents, those who agreed to defect through Turncoat, and those with low loyalty.
+01:02323970+1	Cures allies of ailments.
+01:02323998+1	Raises all allies' morale.
+01:023239c0+1	Lowers all enemies' morale.
+01:023239e4+1	Makes it rain for 10 turns.
+01:02323a10+1	Heavily damages the gate.
+01:02323a38+1	No food is used for 3 turns or more.
+01:02323a5c+1	Allied Officers
+01:02323a68+2	View your officers' info, as often as you like each turn.
+01:02323aa4+1	Enemy Officers
+01:02323aac+3	View info on nearby enemy officers. Higher Int widens the range. Costs gold to use.
+01:02323b10+1	Allied Officers
+01:02323b1c+2	View your officers' info, as often as you like each turn.
+01:02323b58+1	Enemy Officers
+01:02323b60+1	View info on enemy officers.
+01:02323b7c+1	Full Retreat
+01:02323b88+2	All your units retreat to an adjacent city of yours or a vacant city.
+01:02323bd4+2	Officers in the castle retreat to an adjacent city of yours or a vacant city.
+01:02323c18+1	Sortie
+01:02323c20+2	Send out officers in the castle. Castle only.
+01:02323c64+2	The computer handles it all. Once delegated, you can't change it.
+01:02323cb4+1	Change the settings.
+01:02323cd0+1	Wait
+01:02323cd8+3	Wait in place and end the turn. Waiting without acting stores 1 mobility.
+02:02310a4c+5	Let a friend's DS Card found a realm with officers you made. To send data, you need 1 new ruler and 3 new officers without a post.
+02:02310ae4+1	Link Duel:
+02:02310af4+2	Duel between two DS systems. A game for 2 players.
+02:02310b30+1	Send Data:
+02:02310b40+3	Sends 1 new ruler, 3 new officers and up to 5 Specialty Items to your friend.
+02:02310b8c+1	Receive Data:
+02:02310ba0+3	Receives Link Founding data. Any Link Founding data you already have is deleted.
+02:02310bfc+1	DS Wireless Play:
+02:02310c14+1	DS systems, each with a DS Card,
+02:02310c30+1	battle each other.
+02:02310c3c+1	Choose a new officer, and you can also
+02:02310c60+1	equip Specialty Items.
+02:02310c7c+1	DS Download Play:
+02:02310c94+1	Play with just one DS Card.
+02:02310cb4+1	The side with the DS Card can also
+02:02310cd4+1	choose new officers.
+02:02310ce4+1	You need 5 or more new officers made
+02:02310d0c+1	to use them.

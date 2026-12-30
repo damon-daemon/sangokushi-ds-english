@@ -1,0 +1,68 @@
+# items: index in the table at 0x02116c99 <TAB> English
+0	Art of War
+1	Mengde's Book
+2	Book of Escape
+3	Taiping Yaoshu
+4	Qinggang Sword
+5	Yitian Sword
+6	Seven Star
+7	Green Dragon
+8	Red Hare
+9	Dilu
+10	Zhuahuang
+11	Qing Nang Shu
+12	Imperial Seal
+13	Serpent Slayer
+14	White Horse
+15	Twin Swords
+16	Feather Fan
+17	Ferghana Horse
+18	Serpent Spear
+19	Bronze Sparrow
+20	Analects
+21	Twin Halberds
+22	Jueying
+23	Sky Piercer
+24	Mountains & Seas
+25	Nine Bestowments
+26	Li Guang's Bow
+27	Meteor Hammer
+28	Liang Horse
+29	Buddhist Sutra
+30	Jade Dragon Disc
+31	Great Axe
+32	Han Feizi
+33	Topaz
+34	Trident Blade
+35	Guanzi
+36	Wheeled Chair
+37	Silk Scent Bag
+38	Shiji
+39	Lu's Mirror
+40	Ruby
+41	Gu Ding Blade
+42	Beast Inkstone
+43	Youji's Bow
+44	Methods of Sima
+45	Three Strategies
+46	Iron Chain
+47	Iron Whip
+48	Iron Snake Spear
+49	Gold Earrings
+50	He's Jade Disc
+51	Sapphire
+52	Abacus
+53	Six Teachings
+54	Ox Lamp
+55	Sleeve Arrows
+56	Jasper
+57	Flying Knives
+58	Wu Hook
+59	Zuo Zhuan
+60	Hundred Forge
+61	Sun Bin's War
+62	Laozi
+63	Divine Blade
+64	Taixuan Charm
+65	Cold Damage
+66	Five Beasts' Soul

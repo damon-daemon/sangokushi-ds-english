@@ -1,0 +1,170 @@
+A9:0211f034	Repelled them!
+A9:0211f044	War funds and food
+A9:0211f2b0	War abroad
+A9:0211f48c	give
+A9:0211f4a0	Only the ruler can do that.
+A9:0211f4b4	Talent to serve our\nrealm must lie hidden.
+A9:0211f4e0	Doing that would be\nwasted effort.
+A9:0211f614	That one will surely\nlend us their strength.
+A9:0211f63c	That won't be easy,\nI fear.
+A9:0211f664	Go
+A9:0211f718	It's no use!
+A9:0211f724	So little won't win\nyour officers' hearts.
+A9:0211f750	Winning your officers'\nhearts is a good thing.
+A9:0211f774	I'll serve you with\neven greater loyalty.
+A9:0211f80c	The people will surely\nbe delighted.
+A9:0211f82c	That won't win the\npeople's hearts!
+A9:0211f9fc	It will be delegated.\n
+A9:0211fc54	Alms
+A9:0211fee8	 gladly\nagreed, my lord.
+A9:0211ffdc	Joining that sort will\nbring trouble later.
+A9:0211ff90	 will surely\nsee the task through.
+A9:0211ff48	 may find\nit too heavy a task...
+A9:0211ff24	 will surely\nagree to it.
+A9:0211fecc	 would\nnever agree, I think.
+A9:0211ff6c	We can avoid shedding\nneedless blood.
+A9:0211ffb4	They hardly seem the\nkind to surrender.
+A9:0211ff04	All will go just\nas I wish!
+A9:0211feb4	Did I misjudge that\none's generosity?
+A9:021200b8	Could you not send aid\nto our realm?
+A9:021200dc	 should rule.\nStep down and retire!
+A9:021200f8	's power\nhas reached its end!
+A9:02120110	~
+A9:02120128	Form an alliance\nwith us
+A9:02120138	: join us\nin attacking it
+A9:02120150	: pull your\ntroops out
+A9:02120160	Agree to a\ntrade
+A9:02120170	, we ask.
+A9:021202b4	In that case,\nvery well.
+A9:021202d0	What a petty soul! And\nyou call yourself a ruler?
+A9:02120384	 says they'll\nback up our army.
+A9:021203ac	Let's win on our own\nand show them up!
+A9:02120474	 will pull\ntheir troops back, I hear.
+A9:02120494	Let's cut those\nwretches down!
+A9:02120528	What will we offer?
+A9:02120544	What will you demand?
+A9:021205a0	It will surely succeed.
+A9:021205b8	That won't get us far.
+A9:021205e8	They'll surely send\nus aid.
+A9:02120608	Getting aid won't be\nthat easy...
+A9:021206f8	Leaving that one alive\nwon't serve you, my lord!
+A9:02120720	Watch me cut those\nwretches down!
+A9:02120954	Surely you'll repay us\nat least this much?
+A9:0212090c	If this will do,\nwe accept.
+A9:0212099c	Our strength is small,\nbut we'll always help.
+A9:021208ec	Given our bond, we'll\nput up with it.
+A9:02120978	We'll rebuild our army\nand face you again!
+A9:021209c4	I'm not keen on this.\nLet's talk another time.
+A9:021208cc	Come learn our army's\nmight firsthand!
+A9:02120930	If you want my realm,\ntake it in battle!
+A9:02120a30	Isn't this quite a\nfine offer?
+A9:02120a54	We could well lend\nthem our strength.
+A9:02120a78	Truly, further fighting\nseems pointless.
+A9:02120aa4	Aren't these rather\ngood terms?
+A9:02120ac8	This much should do\nno harm.
+A9:02120ae8	For the people's sake,\nyou should accept.
+A9:02120b0c	Use this chance to\nbuild up our strength.
+A9:02120b28	It wouldn't hurt to\nput them in our debt.
+A9:02120b4c	I can't agree to\nsuch terms.
+A9:02120b6c	Then why did we send\nout troops at all?
+A9:02120b88	Have them make the\nterms fair.
+A9:02120bac	You must never accept\nsuch a thing!
+A9:02120bd0	Surrender would leave\nour realm no future.
+A9:02120bfc	My lord, don't fall\nfor sweet talk!
+A9:02120c3c	We don't owe them\nthat much.
+A9:02120cc0	 is a\nreasonable soul. Good.
+A9:02120ce0	: let's crush\nthem in one stroke!
+A9:02120cf8	There's no way they'll\ngive a good answer.
+A9:02120d24	I need no help from you!
+A9:02120d68	Know that you're next!
+A9:02120d80	A pity. We'll fight you\nwith all we have.
+A9:02120da8	Regret it once you lose!
+A9:02120dc0	Is the realm your toy?\nWhat of the people?
+A9:02120dec	It all ends the same way!
+A9:02120e04	Now I know your true\nnature all too well.
+A9:02120e24	Can green pups like you\ncut me down?
+A9:02120e44	You'll surely\nregret this!
+A9:02120e60	We'll destroy you even\nif we stand alone!
+A9:02120e80	A pity. We'll fight you\nwith all we have.
+A9:02120ea8	Remember this! I'll\nrepay this debt!
+A9:02120ec8	Why did you ever make\nan alliance with us?
+A9:02120ef0	Our alliance with you\nmeans nothing now!
+A9:02120f98	I think it'd be\nwasted effort.
+A9:02120fb0	I doubt we'll learn\nmuch.
+A9:02120fd4	We should get something\nworthwhile.
+A9:02120ffc	We should get good\nresults!
+A9:02121018	It's certain to\nsucceed.
+A9:02121580	I await a fine harvest!
+A9:02121594	Doing nothing would\nbe better.
+A9:02121624	The town will prosper.
+A9:02121730	: scheme here
+A9:0212173c	A clever plan.\nIt's sure to work!
+A9:0212175c	Please stop. It's\nbound to fail.
+A9:02121798	: pull back
+A9:02121918	We can expect a\ngood answer!
+A9:02121934	It'll come to nothing.
+A9:02121998	I'm sure it'll go\nwell.
+A9:021219b4	I doubt they'd fall\nfor such a scheme.
+A9:021219dc	Success! They'll soon\nstart fighting.
+A9:02121a04	Don't expect much.
+A9:02121a20	A total failure.
+A9:02121a40	 fell\nfor our scheme
+A9:02121a50	 saw\nthrough it
+A9:02121aa0	Scheme where
+A9:02121b50	A clever plan. That\none is sure to rebel!
+A9:02121b7c	Impossible. I can't\nsee it succeeding.
+A9:02121bac	Sleeper Agent
+A9:02121ce0	Please wait a moment.
+A9:02121ccc	I'll let you have it.
+A9:02121cf8	Will you take it?
+A9:02121cc4	As a favor, 
+A9:02121f84	If it's for the realm,\nit can't be helped.
+A9:02121fac	Do you mean to betray\nthe people's trust?
+A9:02122060	The people will surely\nrejoice.
+A9:0212207c	Rule well for long and\nthe people will respond.
+A9:021220a8	Please think of the\npeople a bit more.
+A9:021220c8	I only hope the people\ndon't revolt...
+A9:02122198	Transport
+A9:02122324	Move your base?
+A9:0212233c	Give up this land?
+A9:02122470	It will help us in war.
+A9:02122488	Our soldiers' morale\nis already high enough.
+A9:02122568	Joint army
+A9:021226b4	They're no match for\nour military might.
+A9:021226d0	Heaven's favor seems\nto be with us.
+A9:021226ec	A worthy opponent\nindeed.
+A9:0212270c	Strength is even. Tactics\nwill decide it.
+A9:02122734	As things stand, we\nhave no chance to win.
+A9:02122758	Bide your time and\nbuild up your strength.
+A9:02122778	Isn't our food short?
+A9:02122790	They're our allies!\nPlease reconsider.
+A9:021227b4	We have an alliance\nwith that realm!
+A9:021227d8	If you insist, break\nthe alliance first.
+A9:02122804	Break the alliance first,\nor lose the people's trust.
+A9:02122910	Who will conscript?
+A9:02122928	Who will recruit soldiers?
+A9:02122970	The results will surely\nshow in battle.
+A9:02122990	Any more would be\nwasted effort...
+A9:021229b4	Drilling with no troops\nis pointless!
+A9:02122b8c	has won!
+A9:02122b98	was beaten.
+A9:02122cd4	Those terms are impossible.
+A9:02122d64	what will you do?
+A9:02122cb4	Release
+A9:02122cbc	Execute
+A9:02122cc8	Recruit
+A9:02122d18	Accept
+A9:02122d24	Refuse
+A9:02123334	Set free
+A9:02123358	Set them free. 
+A9:02123368	Behead them. 
+A9:02123390	I'm still a warrior. I\nwon't serve two masters.
+A9:021233b4	I won't aid traitors!\nKill me quickly!
+A9:021233d4	Woman though I am, I\nknow what loyalty is.
+A9:02123400	Recruit
+A9:02127854	Get 50,000 gold, 500,000\nfood in Ye. Gather 5\nofficers surnamed Cao.
+A9:0212782c	Hold the Imperial Seal;\nbring Wan's public\nsupport to 30 or less.
+A9:02127808	Hold 20+ lands, each with\npublic support at 100.
+A9:020f8094	Lord %s: 
+A9:021710e4	Lord %s: 
+A9:02171114	Lord %s: 
